@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-20",
+    "dateline": "Sunday, December 20",
+    "audio": "episodes/2026-12-20.mp3",
+    "json": "episodes/2026-12-20.json",
+    "duration_sec": 2908.7
+  },
+  {
     "date": "2026-12-19",
     "dateline": "Saturday, December 19",
     "audio": "episodes/2026-12-19.mp3",
@@ -201,12 +208,5 @@
     "audio": "episodes/2026-11-19.mp3",
     "json": "episodes/2026-11-19.json",
     "duration_sec": 2890.0
-  },
-  {
-    "date": "2026-11-18",
-    "dateline": "Wednesday, November 18",
-    "audio": "episodes/2026-11-18.mp3",
-    "json": "episodes/2026-11-18.json",
-    "duration_sec": 2852.2
   }
 ]
