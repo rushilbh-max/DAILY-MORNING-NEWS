@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-21",
-  "dateline": "Monday, December 21",
+  "date": "2026-12-22",
+  "dateline": "Tuesday, December 22",
   "title": "Grace Bath World — Morning Brief",
-  "audio": "episodes/2026-12-21.mp3",
-  "duration_sec": 2903.7,
-  "est_minutes": 47.9,
-  "word_count": 6113,
-  "generated_utc": "2026-12-21T02:02:08Z",
+  "audio": "episodes/2026-12-22.mp3",
+  "duration_sec": 2890.3,
+  "est_minutes": 47.7,
+  "word_count": 6063,
+  "generated_utc": "2026-12-22T03:55:45Z",
   "chapters": [
     {
       "title": "Opening",
@@ -14,39 +14,39 @@
     },
     {
       "title": "Top headlines",
-      "start": 22.4
+      "start": 22.6
     },
     {
       "title": "Bhopal and Madhya Pradesh",
-      "start": 372.9
+      "start": 385.9
     },
     {
       "title": "Business and markets",
-      "start": 612.6
+      "start": 630.3
     },
     {
       "title": "Money, tax and personal finance",
-      "start": 1160.4
+      "start": 1210.6
     },
     {
       "title": "Science and technology",
-      "start": 1852.9
+      "start": 1836.7
     },
     {
       "title": "Development and policy",
-      "start": 2281.1
+      "start": 2377.1
     },
     {
       "title": "Across India",
-      "start": 2353.2
+      "start": 2439.1
     },
     {
       "title": "Around the world",
-      "start": 2726.0
+      "start": 2695.2
     },
     {
       "title": "Sign-off",
-      "start": 2898.5
+      "start": 2885.1
     }
   ],
   "sections": [
@@ -54,47 +54,47 @@
       "title": "Top headlines",
       "items": [
         {
-          "title": "Tata Sons may induct Chandra as additional director if AGM deadline missed",
+          "title": "Grandkids of Chinese soldier jailed for spying in 1963 get OBC certificates",
           "source": "Times of India"
         },
         {
-          "title": "Washout forecast for winter, and it's frosty in opposition camp",
+          "title": "Choke hold: Delhi hits month's worst AQI; 15 stations enter severe zone",
           "source": "Times of India"
         },
         {
-          "title": "Gujarati bizman arrested in Europe after faking US robbery for wife's visa",
+          "title": "People always remember Virat's knocks versus Pak...they will remember mine too: Tilak",
           "source": "Times of India"
         },
         {
-          "title": "Trade deals will unlock markets worth rupees 1,500 lakh crore for India: PM Modi",
+          "title": "Accenture CEO Julie Sweet may have just busted biggest AI myth",
           "source": "Times of India"
         },
         {
-          "title": "'This is a Test match': Ponting slams fielder for wearing training cap",
+          "title": "Driver blames brakes, police suspect speed: How Delhi bus turned signal into death trap",
           "source": "Times of India"
         },
         {
-          "title": "Joe Root equals Tendulkar's massive Test record after masterclass against SA",
+          "title": "ITAT Cochin rejects 50 percent profit estimate on Kerala lottery agent's rupees 95 lakh",
           "source": "Times of India"
         },
         {
-          "title": "Maine court clears hotel of liability after woman dies on coastal trail",
+          "title": "Microsoft buyout offer for 60,000 employees expires; what HR head said",
           "source": "Times of India"
         },
         {
-          "title": "Crude oil continues to rally as attacks on tankers raise supply disruption concerns",
+          "title": "'Indicator of insecurity': Cong MP on Centre's order barring foreigners from protests",
           "source": "Times of India"
         },
         {
-          "title": "Michael Dell on 45 years of using PCs: AI is changing how we use computers",
+          "title": "Punjab farmer turns 3 acres of sugarcane into 700 quintals of jaggery a year",
           "source": "Times of India"
         },
         {
-          "title": "Hezbollah draws massive crowds in Beirut, warns of 'no limits' to protests - watch",
+          "title": "Google's AI 'mind-reader' Neel Nanda took a 90 percent pay cut; his reason should worry us",
           "source": "Times of India"
         },
         {
-          "title": "Lockheed offers India C-130J production line, tech transfer",
+          "title": "Manny Pacquiao avoids $5.1m payout after court voids boxing management deal",
           "source": "Times of India"
         }
       ]
@@ -103,75 +103,75 @@
       "title": "Bhopal and Madhya Pradesh",
       "items": [
         {
-          "title": "BMC To Survey Encroachments Within 50 Metres Of Bhopal's 3 Historic Lakes, Plans Restoration and Beautification",
+          "title": "Christmas 2026, New Year 2027: FDA Issues Food Safety Advisory For Bakeries In Bhopal; Strict Hygiene and Temperature Norms Mandated",
           "source": "Free Press Journal"
         },
         {
-          "title": "Mule Bank Account and SIM Card Network Busted In Bhopal; Delhi-Based Agent Arrested, Nepal Link Emerges",
+          "title": "MP Government Drops Indira Gandhi's Name From 3 Pension Schemes, Relaxes Disability Pension Norms; Aadhaar Verification Mandatory By December 31",
           "source": "Free Press Journal"
         },
         {
-          "title": "MP's Ranjana Yadav Breaks Race Walk Record At Khelo India Youth Games 2026; State's Medal Tally Reaches 30",
+          "title": "MP Cabinet Approves Over 1,800 Posts For Cancer Treatment At 5 Government Hospitals; rupees 643 Crore Sanctioned For Chitrakoot Renovation",
           "source": "Free Press Journal"
         },
         {
-          "title": "Congress To Stage Protest In Bhopal Over Alleged Atrocities Against Tribals Despite Police Denying Permission; Plans Governor's Residence Gherao",
+          "title": "Digvijaya Singh's Satya Sanatan Swabhiman Yatra Reaches Ayodhya After Two Months; Offers Prayers At Ram Temple, Seeks Independent Probe Into Alleged Irregularities",
           "source": "Free Press Journal"
         },
         {
-          "title": "'Bhopal Taught Me The Value Of Relationships': Javed Akhtar Gets Emotional Recalling Childhood Memories and College Days",
+          "title": "Nitin Nabin To Inaugurate rupees 1,686 Crore Narmada Water Project In MP's Satna On December 23; Over 3 Lakh Farmers' Families To Benefit",
           "source": "Free Press Journal"
         },
         {
-          "title": "Metro Tunnel Work Brings Old Bhopal To A Standstill; Markets Shut, Heavy Barricading and Traffic Diversions Disrupt Normal Life",
+          "title": "Bhopal Air Pollution: AQI Data Missing For Nearly One-Third Of 70-Day Period; No 'Good' Air Quality Day Recorded Across 3 Stations",
           "source": "Free Press Journal"
         },
         {
-          "title": "Gold Rate Today in Bhopal (20 Dec 2026)",
+          "title": "Jal, jungle, zameen: Tribal protesters take to Bhopal streets, police use water cannons",
           "source": "Local"
         },
         {
-          "title": "Busy Restaurants Can Negotiate Better Deals With Food Delivery Apps, May Even Earn Reverse Commissions: IIM Indore Study",
+          "title": "42 years after Bhopal gas tragedy, Madhya Pradesh HC moots Narmada water supply to affected wards",
+          "source": "Local"
+        },
+        {
+          "title": "Bhopal Takes a Global Cinematic Bow as PIFFI 2026 Concludes with Javed Akhtar's Poetry and Film Awards",
+          "source": "Local"
+        },
+        {
+          "title": "Six 'quit' Bhopal's royal Waqf trust as metro-graveyard row deepens; royal family voices dissent",
+          "source": "Local"
+        },
+        {
+          "title": "IWAI Reviews Progress of Narmada River Cruise Circuit Connecting Statue of Oneness with Statue of Unity",
+          "source": "Local"
+        },
+        {
+          "title": "After Wet Waste, Indore To Produce Bio-CNG From Sewage Sludge At 120 MLD Kabitkhedi Plant; Production Targeted Within A Year",
           "source": "Free Press Journal"
         },
         {
-          "title": "Congress, so-called activists creating confusion among tribals: Madhya Pradesh CM Mohan Yadav",
+          "title": "Congress tribal march in Bhopal faces water cannons; Patwari vows 2-lakh push under Rahul Gandhi",
           "source": "Local"
         },
         {
-          "title": "Bhopal metro work near Shahi Qabristan triggers row; Congress, AIMIM leaders detained",
+          "title": "Student dies after two cars collide, 8 hurt",
           "source": "Local"
         },
         {
-          "title": "Security tightened in Bhopal ahead of MP Tribal Congress's foot march to governor's residence",
+          "title": "Businessman dies as speeding car rams divider in Shahpura",
           "source": "Local"
         },
         {
-          "title": "MP High Court Warns School Education Department Of Contempt Proceedings Over Teacher's Withheld Salary, Sets 30-Day Deadline",
+          "title": "Looming Water Crisis In Indore: IMC Mulls Taking Over Industrial Tubewells For Drinking Water; Industries Face Groundwater Curbs and Heavy Penalties",
           "source": "Free Press Journal"
         },
         {
-          "title": "Hospital firing accused dines at Bhopal eatery",
+          "title": "Police stop Congress tribal march in Bhopal with water cannons; memorandum submitted to governor",
           "source": "Local"
         },
         {
-          "title": "Bhopal Metro tunnel work begins amid protests, heavy police deployment India News",
-          "source": "Local"
-        },
-        {
-          "title": "Baggage Handling Under Scanner At Indore Airport As Air India Express Passenger Reports Missing Luggage; Second Complaint In 2 Days",
-          "source": "Free Press Journal"
-        },
-        {
-          "title": "Bhopal Metro Work Begins at Disputed Royal Graveyard Amid Heavy Security; Congress MLA Detained",
-          "source": "Local"
-        },
-        {
-          "title": "Indore's School Of Excellence For Eye Records Ninefold Rise In OPD Footfall and Surgeries In 4 Years; Patient Visits Cross 1 Lakh In 2026",
-          "source": "Free Press Journal"
-        },
-        {
-          "title": "Hamidia Hospital firing accused dines in Bhopal along with policemen, without handcuffs",
+          "title": "Madhya Pradesh Approves Bidding Deviations for 200 MW of FDRE",
           "source": "Local"
         }
       ]
@@ -180,112 +180,112 @@
       "title": "Business and markets",
       "items": [
         {
-          "title": "Soybeans rise for 4th session on Brazilian weather, demand",
+          "title": "Demerger News: Stock below rupees 100! NCLT approves business split plan of Delta Corp - details",
           "source": "Livemint Markets"
         },
         {
-          "title": "FDs offer 7-8 percent , equities promise 8-17 percent : Where should you put money in 2027?",
+          "title": "Motilal Oswal bullish on 'Hospitality'; prefers Indian Hotels, Lemon Tree",
           "source": "Business Standard"
         },
         {
-          "title": "India's largest power discom MSEDCL plans rupees 10,000 crore IPO in March",
+          "title": "Ircon dividend: Railway PSU to announce 1st interim cash reward of FY27 soon; check meeting date",
+          "source": "Livemint Markets"
+        },
+        {
+          "title": "Kotak Neo raises HAL target price; 'Buy' rating on Alivus Life; here's why",
           "source": "Business Standard"
         },
         {
-          "title": "Gold rush has cooled, and lenders have a growth problem coming up",
+          "title": "Hong Kong Orders Brokers to Patch Defenses After Suspected Hacks",
           "source": "Livemint Markets"
         },
         {
-          "title": "Mutual funds add rupees 8.65 trn in 2026, eye rupees 100 trn in assets next year",
+          "title": "Stocks to watch: BEML, HCLTech, Vedanta, Allcargo Global, Crystal Crop",
           "source": "Business Standard"
         },
         {
-          "title": "Dollar off highs but supported as traders prepare to stand down for holidays",
+          "title": "NSE shares rise 47 percent against IPO price, HDFC Securities sees 15 percent more gains Check target price, returns",
           "source": "Livemint Markets"
         },
         {
-          "title": "Oil, FII trading, US GDP, inflation data likely to drive market this week",
+          "title": "Stock Market LIVE: GIFT Nifty signals higher open; Asia mkts mixed as traders assess tech rally",
           "source": "Business Standard"
         },
         {
-          "title": "Banks and tech lift Australian shares; NZ hits record high",
+          "title": "Vedanta Aluminium share buyback: Anil Agarwal's company to announce first-ever repurchase after demerger today",
           "source": "Livemint Markets"
         },
         {
-          "title": "MSEDCL targets March 2027 launch of rupees 10,000 crore IPO to cut debt",
+          "title": "Stock ideas: Engineers India, NAM-India top bets by Anand James of Geojit",
           "source": "Business Standard"
         },
         {
-          "title": "BSE flexes its pricing power. Is there more steam left?",
+          "title": "IPO boom may hit rupees 2 trillion in 2027, minus mega deals",
           "source": "Livemint Markets"
         },
         {
-          "title": "Sebi probes Stockal's role in alleged US stock account breach",
+          "title": "Asian shares drift as US chip curbs revive concerns over AI trade",
+          "source": "Business Standard"
+        },
+        {
+          "title": "US markets today: Why did Anthropic stock plunge 4 percent while Nvidia, Broadcom and other AI stocks rallied? Explained",
           "source": "Livemint Markets"
         },
         {
-          "title": "Anil Agarwal bets big on Bihar, from minerals to IPL",
+          "title": "Oil prices steady as Hormuz attacks offset by higher Saudi crude exports",
+          "source": "Business Standard"
+        },
+        {
+          "title": "OYO share price up 16 percent from IPO level of rupees 13; expert recommends 'Buy' rating for 46 percent upside",
+          "source": "Livemint Markets"
+        },
+        {
+          "title": "Can Indian stock market see a Santa Claus rally in 2026? Analysts weigh in",
+          "source": "Business Standard"
+        },
+        {
+          "title": "rupees 9 crore offer is half the picture of Indian salaries",
           "source": "Economic Times"
         },
         {
-          "title": "Investors are cautious, and not discounting risks inadequately, says UBS Securities' Diviya Nagarajan",
+          "title": "Indian shares eye positive start, but caution persists with crude at $90",
           "source": "Livemint Markets"
         },
         {
-          "title": "Fresh attacks in Hormuz counter Rubio's remarks",
+          "title": "MCX revives bullion index futures, offering exposure to gold and silver",
+          "source": "Business Standard"
+        },
+        {
+          "title": "Hasina plans a Christmas homecoming in Bangladesh",
           "source": "Economic Times"
         },
         {
-          "title": "Raja Venkatraman recommends three stocks for 21 December",
+          "title": "Century-Old Private Debt Market Doubles in Three Years on AI",
           "source": "Livemint Markets"
         },
         {
-          "title": "DTH TV is struggling, even without the box",
+          "title": "CBI books suspended SEBI official, two others over 'multi-crore bribery'",
+          "source": "Business Standard"
+        },
+        {
+          "title": "'I let you down': Jensen Huang's holiday note",
           "source": "Economic Times"
         },
         {
-          "title": "Markets with Bertie What the temperature 'feels like'",
+          "title": "Top stocks to watch today: HCL Tech, Adani Enterprises, Nazara Tech shares in focus on Tuesday, Dec 22 Full list here",
           "source": "Livemint Markets"
         },
         {
-          "title": "OpenAI halts experiment as agents pursue own goals",
+          "title": "CLSA India begins single-stock futures trading on NSE IX in GIFT City",
+          "source": "Business Standard"
+        },
+        {
+          "title": "Iran claims strike on Patriot system in Kuwait",
           "source": "Economic Times"
         },
         {
-          "title": "Slump in China Tech Triggers Record Options Trading in Hong Kong",
-          "source": "Livemint Markets"
-        },
-        {
-          "title": "Punjab streets see crime, fear amid poll buzz",
-          "source": "Economic Times"
-        },
-        {
-          "title": "Copper Retreats After Rally as Demand Concerns Persist",
-          "source": "Livemint Markets"
-        },
-        {
-          "title": "Chinakuri's Paradox: A slogan, several warnings",
-          "source": "Economic Times"
-        },
-        {
-          "title": "Sebi to discuss rupees 1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet",
-          "source": "Livemint Markets"
-        },
-        {
-          "title": "Banks seek RBI relief as liquidity crunch bites",
-          "source": "Economic Times"
-        },
-        {
-          "title": "Satya Nadella sold $285 million in Microsoft shares before Washington's 7 percent tax kicked in: What's their value today?",
-          "source": "Livemint Markets"
-        },
-        {
-          "title": "British FI invests $100 m in Piramal Finance",
-          "source": "Economic Times"
-        },
-        {
-          "title": "Bank dividend king: SBI versus HDFC Bank versus ICICI Bank versus Bank of Baroda - Which bank paid the biggest dividend in 2026?",
-          "source": "Livemint Markets"
+          "title": "IIFL Finance shares plunge 12.3 percent amid rupees 9,292 crore tax penalty concerns",
+          "source": "Business Standard"
         }
       ]
     },
@@ -293,111 +293,107 @@
       "title": "Money, tax and personal finance",
       "items": [
         {
-          "title": "Planning for your child's future? How much to invest monthly for education and marriage goals",
+          "title": "Social security: Rajasthan increases monthly pension by rupees 100 from Jan, check how much you get; CM urges wider access",
+          "source": "Livemint Money"
+        },
+        {
+          "title": "Why Flexibility Matters in Changing Markets: ICICI Prudential Flexi Cap Fund",
           "source": "ET Wealth"
         },
         {
-          "title": "Gurgaon bride loses rupees 2.4 lakh to makeup artists; consumer court orders refund with 9 percent interest- Here's what happened",
+          "title": "RBI updates government securities rules: What changes for retail investors and bond market participants? 6 key points",
           "source": "Livemint Money"
         },
         {
-          "title": "Retirement bucket strategy: Why this popular withdrawal approach may give retirees a false sense of security",
+          "title": "8th Pay Commission: Railway pensioners' society urges Nirmala Sitharaman to amend ToR to include pre-2026 retirees",
+          "source": "Livemint Money"
+        },
+        {
+          "title": "CM Kamal Yojana First Instalment LIVE: Why is Aadhaar-linked bank account important? All you need to know",
+          "source": "Livemint Money"
+        },
+        {
+          "title": "PNB's 444-day FD: Who is eligible? What are withdrawal rules; check interest offered as new rates take effect",
+          "source": "Livemint Money"
+        },
+        {
+          "title": "rupees 122 lakh crore made in 5 years. The next opportunity may be in stocks you're ignoring",
           "source": "ET Wealth"
         },
         {
-          "title": "Theobroma charges Ludhiana man rupees 10 for carry bag; consumer court orders refund with 8 percent interest, rupees 20,000 compensation",
+          "title": "Mutual funds in 2026: Which category emerged as the biggest winner for investors this year? Check top-performing funds",
           "source": "Livemint Money"
         },
         {
-          "title": "RBI VRR Auction: RBI to inject rupees 1 lakh crore into banking system on December 21 to ease cash shortage",
+          "title": "Aditya Birla SL Pension Fund launches NPS Swasthya with rupees 30 lakh health cover; eligibility and benefits explained",
           "source": "Livemint Money"
         },
         {
-          "title": "8th Pay Commission: Fitment factor projections range from 1.83 to 3.83; how much could govt employees' salaries rise?",
+          "title": "InvITs versus bonds: What investors need to know before investing",
+          "source": "ET Wealth"
+        },
+        {
+          "title": "Small-cap mutual funds: Bandhan, Invesco and Nippon India attract rupees 2,448 crore in November. How do portfolios compare?",
           "source": "Livemint Money"
         },
         {
-          "title": "Moved back to India? Here's how your US stock gains will be taxed",
+          "title": "Union Budget 2027: Higher standard deduction, FD tax relief, NPS benefits among 7 income tax proposals taxpayers want",
           "source": "Livemint Money"
         },
         {
-          "title": "UP's CM-KAMAL Yojana: Will you be eligible if your father-in-law is a retired govt employee or your husband is employed?",
+          "title": "Fixed deposit rates compared: Check latest FD interest rates of SBI, ICICI, PNB, Canara Bank and 7 others",
+          "source": "ET Wealth"
+        },
+        {
+          "title": "CM Kamal Yojana status check online before 1st instalment release date: Step-by-step guide to get rupees 10,000 from Yogi Government",
           "source": "Livemint Money"
         },
         {
-          "title": "Senior citizen FD rates up to 8.70 percent after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan",
+          "title": "Transferring money to spouse, parents or children to save tax? 8 income tax rules explained",
+          "source": "ET Wealth"
+        },
+        {
+          "title": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch",
           "source": "Livemint Money"
         },
         {
-          "title": "They spotted a Gen Z pickle craze on TikTok and built an $8.5 million business. How did two friends do it?",
+          "title": "'Money is changing hands, not leaving the banking system,' says Rituparna Banerjee",
           "source": "Livemint Money"
         },
         {
-          "title": "FD versus Debt Mutual Funds versus Gold versus Savings Account: Where would rupees 1 lakh have earned the highest returns in 2026?",
+          "title": "8th Pay Commission: Will your salary rise 10 percent , 20 percent or 33 percent ? What Morgan Stanley and JP Morgan estimates mean",
+          "source": "ET Wealth"
+        },
+        {
+          "title": "Tenant skips rent payments since April 2023 over psychiatric illness: Why Calcutta HC rejected his plea",
           "source": "Livemint Money"
         },
         {
-          "title": "Suryoday Small Finance Bank FD rates: Earn up to 8.25 percent on 5-year deposits; Here's how much rupees 1 lakh grows to",
+          "title": "Markets have been tough. Here's how to prepare your portfolio for what comes next",
           "source": "Livemint Money"
         },
         {
-          "title": "CM Kamal Yojana: Are you facing website issues? Are you unable to fill form? Government launches helpline numbers",
+          "title": "Can't repay your gold loan? 6 things you must know about bank auctions and your rights",
+          "source": "ET Wealth"
+        },
+        {
+          "title": "Bank FD versus Post Office TD: Where will your rupees 5 lakh investment grow faster? Interest rate comparison",
           "source": "Livemint Money"
         },
         {
-          "title": "India's digital lending, insurance markets set to grow 27-28 percent by FY31, as per Razorpay estimates",
+          "title": "BEL retiree gets rupees 63 less than promised pension; consumer court orders SBI Life, BEL to pay 10 years' dues",
           "source": "Livemint Money"
         },
         {
-          "title": "Want to invest abroad? Overseas Fund of Funds saw nearly 11 percent CAGR over 5 years: ICRA lists top 10 performing FoF schemes",
+          "title": "Top 5 multi-cap mutual funds that outperformed the category and peers in 2026, with top returns exceeding 20 percent",
           "source": "Livemint Money"
         },
         {
-          "title": "8th Pay Commission: How repeating the 7th Pay Commission's 2.57 fitment factor could boost salaries further",
+          "title": "Your grandparents may have forgotten money in old bank FDs: How grandchildren and legal heirs can trace and claim it",
           "source": "Livemint Money"
         },
         {
-          "title": "88-year-old lived in 8 rented homes for 18 years: Delhi HC orders daughter-in-law to vacate her house",
-          "source": "Livemint Money"
-        },
-        {
-          "title": "UPI alert rules change from January: Why bank customers must update these 4 settings to track transactions",
-          "source": "Livemint Money"
-        },
-        {
-          "title": "Keralam govt sanctions rupees 1,092 crore for December welfare pension, to start disbursals from Monday , All we know",
-          "source": "Livemint Money"
-        },
-        {
-          "title": "Gurgaon firm gets rupees 1.21 lakh payout after e-scooter worth rupees 80,000 fails in 10 days: What's the case?",
-          "source": "Livemint Money"
-        },
-        {
-          "title": "EPFO advisory for employers: Check new employees' wages and EPS membership before making EPF contribution payments",
-          "source": "Livemint Money"
-        },
-        {
-          "title": "CM Kamal Yojana: Is December 22 the last date to apply? Check eligibility, benefits and registration process",
-          "source": "Livemint Money"
-        },
-        {
-          "title": "Rani Lakshmibai Scooty Yojana: Can you apply online for a free scooty? Check eligibility and selection process",
-          "source": "Livemint Money"
-        },
-        {
-          "title": "ITR filing: Check last date for filing belated, delayed and updated returns. Why you may pay up to rupees 5,000 penalty",
-          "source": "Livemint Money"
-        },
-        {
-          "title": "Home loan rates December 2026: Compare 36 banks and HFCs offering starting rates from 7.40 percent to Indian homebuyers today",
-          "source": "Livemint Money"
-        },
-        {
-          "title": "New NFO alert! Bandhan MF announces Bandhan Nifty India Defence Index Fund, Offer period, minimum investment, benchmark",
-          "source": "Livemint Money"
-        },
-        {
-          "title": "Direct tax collections in FY27: Net receipts climb 12.16 percent to rupees 19.07 lakh crore, while refunds surge 23.8 percent",
+          "title": "Insurance mis-selling: A game of cat and mouse",
           "source": "Livemint Money"
         }
       ]
@@ -406,96 +402,96 @@
       "title": "Science and technology",
       "items": [
         {
-          "title": "'Not just a tick-box approach': Cyber expert flags AI risks following Bank of Maharashtra cyber breach",
+          "title": "Cyberattacks hit Europe: Portugal's biggest bank, Ikea, Fnac-Darty and Spain's traffic authority affected",
           "source": "Livemint Tech"
         },
         {
-          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-          "source": "TechCrunch"
-        },
-        {
-          "title": "AI disruption could turn Indian IT firms into global AI deployment partners: Report",
-          "source": "Livemint Tech"
-        },
-        {
-          "title": "Sonos' original Ace headphones are a great buy at $120 off",
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
           "source": "The Verge"
         },
         {
-          "title": "'Dune' director says 'there's no AI in the film'",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis , then cashing in on it",
           "source": "TechCrunch"
         },
         {
-          "title": "Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared",
+          "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "Matter of trust: Meta's Muse AI agent tests India's consent and payment rules",
           "source": "Livemint Tech"
         },
         {
-          "title": "The US is supercharging car dependency",
+          "title": "Congress approves warrantless surveillance , but swears change is coming",
           "source": "The Verge"
         },
         {
-          "title": "US Senate passes new chip export controls",
+          "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
           "source": "TechCrunch"
         },
         {
-          "title": "Vivo V80 FE versus Vivo V80 versus Vivo V70 FE: Which is better? Check price, camera, display, battery, other specifications",
-          "source": "Livemint Tech"
+          "title": "These 3 common sleep habits may be quietly aging your brain",
+          "source": "ScienceDaily"
         },
         {
-          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
           "source": "The Verge"
         },
         {
-          "title": "The underrated pleasures of an internet radio",
+          "title": "Less diligence, smaller stakes , how VC has changed in the last decade",
           "source": "TechCrunch"
         },
         {
-          "title": "Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman",
+          "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "The final images from NASA's Mars Odyssey orbiter include the crater Curiosity explored",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "James Webb's mysterious Little Red Dots may not be what we thought",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "Samsung teases The First Look 2027 ahead of CES: Is an AI-powered TV in the new lineup? Here's what to expect",
           "source": "Livemint Tech"
         },
         {
-          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "source": "The Verge"
+        },
+        {
+          "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
           "source": "TechCrunch"
         },
         {
-          "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+          "title": "Best gaming smartphones of 2026: iPhone 18 Pro Max, Samsung Galaxy S26 Ultra, POCO X8 Pro Max and more",
+          "source": "Livemint Tech"
+        },
+        {
+          "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+          "source": "The Verge"
+        },
+        {
+          "title": "Google blames 'editorial lapse' for deleted blog post on AI search and traffic declines",
           "source": "TechCrunch"
         },
         {
-          "title": "a16z's Martin Casado has been so successful in AI, he's building his own Westworld",
+          "title": "Lava Shark 3 5G launched with Unisoc T8200 chip, 6,000mAh battery and Android 16: Check price",
+          "source": "Livemint Tech"
+        },
+        {
+          "title": "Coinbase customers' identity verification data was exposed in a data breach",
+          "source": "The Verge"
+        },
+        {
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
           "source": "TechCrunch"
-        },
-        {
-          "title": "Storm to cause 'problems with Christmas travel' in the US",
-          "source": "BBC Science"
-        },
-        {
-          "title": "Gen Z isn't waiting to fall sick; preventive care jumps 71 percent in a year, corporate doctor consults surge 2.5x: ekincare",
-          "source": "Livemint Science"
-        },
-        {
-          "title": "What drove 2026's extraordinary heat and storms? El Niño is only part of the answer",
-          "source": "Ars Technica"
-        },
-        {
-          "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
-          "source": "The Hindu Sci-Tech"
-        },
-        {
-          "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-          "source": "Ars Technica"
-        },
-        {
-          "title": "Measure the brain, don't judge the mind",
-          "source": "The Hindu Sci-Tech"
-        },
-        {
-          "title": "Wales' longest drought in 20 years comes to an end",
-          "source": "BBC Science"
-        },
-        {
-          "title": "Social status may influence immune system's response to infectious diseases: study",
-          "source": "The Hindu Sci-Tech"
         }
       ]
     },
@@ -503,43 +499,43 @@
       "title": "Development and policy",
       "items": [
         {
-          "title": "India's Richest City Body Eyes Foreign Debt in Infrastructure Push",
+          "title": "Stuck in the Tar Pit: The Cost of Paving India's Future",
           "source": "Policy"
         },
         {
-          "title": "Growth amid uncertainty: A three-way test for India's economy in 2027",
+          "title": "Beyond student recruitment: India Global Education Summit offers a window into India's knowledge economy",
           "source": "Policy"
         },
         {
-          "title": "The Infrastructure Effect: The New Geography Of India's Commercial Real Estate",
+          "title": "IIT Madras co-leads India-EU project to make hydrogen from waste",
           "source": "Policy"
         },
         {
-          "title": "What links a biscuit from Kashi to India's foreign policy. Clue- It's all in the trade deals",
+          "title": "One order, many opportunities: India's highways could be safer, and greener",
           "source": "Policy"
         },
         {
-          "title": "Karnataka reviews preparations for Aero India 2027 to ensure seamless experience",
+          "title": "India's November infrastructure output rises 4.5 percent on-year, slowest pace in six months",
           "source": "Policy"
         },
         {
-          "title": "The India-US Trade Is Not A 'Sell Out', Just Smart Statecraft: Here's Why It Works",
+          "title": "Two Deals, Two Models: How India Is Learning to Fund Its Infrastructure",
           "source": "Policy"
         },
         {
-          "title": "PM Modi says political stability and policy predictability strengthened global confidence in India",
+          "title": "India Commissions 217 Compressed Biogas Plants Under GOBARdhan Scheme",
           "source": "Policy"
         },
         {
-          "title": "FTAs could boost India's exports by $162 billion, support 90 million jobs: CII",
+          "title": "Project on track, Railways moves step closer to Gangtok",
           "source": "Policy"
         },
         {
-          "title": "'World's 50 percent economy open to India': PM Modi touts trade pacts worth rupees 15 lakh crore at BJP meet",
+          "title": "India's core infrastructure sector growth rises 4.5 percent in November",
           "source": "Policy"
         },
         {
-          "title": "India's livestock economy surges 17.20 percent in two years, says govt",
+          "title": "QUICK TAKE EAM S Jaishankar on India's Foreign Policy: Seven Things to Know",
           "source": "Policy"
         }
       ]
@@ -548,71 +544,71 @@
       "title": "Across India",
       "items": [
         {
-          "title": "PM Surya Ghar: Why has the solar scheme been paused? Key reasons and FAQs",
+          "title": "'Surest indicator of insecurity': Congress MP Manish Tewari slams Centre for banning foreigners from anti-government protests",
           "source": "Times of India"
         },
         {
-          "title": "'Incompetent' oppn 'unconcerned' with national interest govt's biggest hurdle: Amit Shah",
+          "title": "PM talks of 'twin miracles', takes a jibe at 'naraz fufas'",
           "source": "Times of India"
         },
         {
-          "title": "21 injured in road accident near J-K's Sonamarg, tourists among victims",
+          "title": "Mehbooba invites Geelani's granddaughter to join PDP",
           "source": "Times of India"
         },
         {
-          "title": "Chhattisgarh excise dept arrests over 18,000 between April-November",
+          "title": "Congress: Yet to decide on offer to discuss SIR in Lok Sabha, 'tribal unrest' in Rajya Sabha",
           "source": "Times of India"
         },
         {
-          "title": "Bhagavad Gita offers model for collective action, says RSS leader Hosabale",
+          "title": "EAM: India engaged with partners on own terms, no dilution of autonomy",
           "source": "Times of India"
         },
         {
-          "title": "TB deaths fall 52 percent in India, but Staph-linked deaths jump 97 percent : Lancet study",
+          "title": "After blocking queries for 3 years, govt discloses rupees 1,275 cr new Parliament cost",
           "source": "Times of India"
         },
         {
-          "title": "India's Bermuda Triangle: The WWII air route where hundreds of aircraft vanished",
+          "title": "'Dear jilted sister': Kirti Azad's indirect dig at Mahua Moitra amid 'gaddar' row",
           "source": "Times of India"
         },
         {
-          "title": "SAD-BJP vow rupees 10 lakh loan to help addicts, 10-yr no-bail for peddlers: Harsimrat Kaur Badal",
+          "title": "'We are prepared': Chirag Paswan says LJP ready to contest all 403 seats in UP",
           "source": "Times of India"
         },
         {
-          "title": "'We must remain in control': Mohan Bhagwat flags AI risks, calls for responsible use",
+          "title": "Opposition protests over tribal rights on 1st day of session, 3 bills tabled amid din",
           "source": "Times of India"
         },
         {
-          "title": "Surat warehouse fire: PM 'distressed' over loss of 9 lives; announces rupees 2 lakh ex-gratia for kin of deceased",
+          "title": "Chillai Kalan brings snow and shivers to Kashmir, Ladakh",
           "source": "Times of India"
         },
         {
-          "title": "Parliament Winter Session: TMC seeks discussion on Bengal coal mine tragedy, EVM fires and SIR",
+          "title": "'Baseless allegations': India rejects claims of intelligence role in Reko Diq attack, reminds Pakistan of terror links",
           "source": "Times of India"
         },
         {
-          "title": "Centre adds five rare diseases to national policy, extends financial aid",
+          "title": "Shiv Sena warns Kunal Kamra ahead of Mumbai shows; comedian questions Mumbai Police",
           "source": "Times of India"
         },
         {
-          "title": "Chhattisgarh tribal protest: 15-point charter seeks 32 percent reservation, protection of land rights and tribal identity",
+          "title": "Centre bars foreigners, OCI cardholders from protests under sweeping new immigration rules",
           "source": "Times of India"
         },
         {
-          "title": "Punjab Police Bust Terror Modules, Arrest 25 Operatives In 50-Day Crackdown",
+          "title": "India-linked letter at heart of Maldives' Chagos claim and why US is watching closely",
+          "source": "Times of India"
+        },
+        {
+          "title": "'Nature to taunt': Mallikarjun Kharge hits back at PM Modi over 'naraz fufa' jibe",
+          "source": "Times of India"
+        },
+        {
+          "title": "Tamil Nadu Public Service Commission Group 1 Result 2026 Out: Check Steps To Access, Main Exam Date",
           "source": "NDTV"
         },
         {
-          "title": "At BJP National Executive, Focus On Winning Formula For Next Year's Polls",
-          "source": "NDTV"
-        },
-        {
-          "title": "'Honest Engine' versus 'Tiger Zinda Hai': How Punjab Poll Battle Is Heating Up",
-          "source": "NDTV"
-        },
-        {
-          "title": "PM Modi's 'Biscuits From Varanasi' Example On What Trade Deals Can Do For India",
+          "title": "69 Medical Students Suspended For Ragging Juniors In UP",
           "source": "NDTV"
         }
       ]
@@ -621,56 +617,64 @@
       "title": "Around the world",
       "items": [
         {
-          "title": "Serbia seeks international help to investigate factory explosion",
+          "title": "Two polar bears killed in Iceland after rare sighting in country",
           "source": "BBC World"
         },
         {
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
           "source": "BBC World"
         },
         {
-          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
           "source": "BBC World"
         },
         {
-          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
           "source": "BBC World"
         },
         {
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
           "source": "BBC World"
         },
         {
-          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
           "source": "BBC World"
         },
         {
-          "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+          "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
           "source": "BBC World"
         },
         {
-          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
           "source": "BBC World"
         },
         {
-          "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+          "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
           "source": "BBC World"
         },
         {
-          "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
           "source": "BBC World"
         },
         {
-          "title": "US Senate passes chip export controls amid Nvidia scandal",
-          "source": "Al Jazeera"
+          "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+          "source": "BBC World"
         },
         {
-          "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-          "source": "Al Jazeera"
+          "title": "China detains 60 people in diseased pork scandal",
+          "source": "BBC World"
         },
         {
-          "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-          "source": "Al Jazeera"
+          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+          "source": "BBC World"
+        },
+        {
+          "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+          "source": "BBC World"
+        },
+        {
+          "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+          "source": "BBC World"
         }
       ]
     }
@@ -678,39 +682,39 @@
   "transcript": [
     {
       "title": "Opening",
-      "text": "Good morning Rushil Bhatia. Here is your daily news for Monday, December 21. In today's briefing: top headlines, bhopal and madhya pradesh, business and markets, money, tax and personal finance, science and technology, development and policy, across india, around the world. Let's begin."
+      "text": "Good morning Rushil Bhatia. Here is your daily news for Tuesday, December 22. In today's briefing: top headlines, bhopal and madhya pradesh, business and markets, money, tax and personal finance, science and technology, development and policy, across india, around the world. Let's begin."
     },
     {
       "title": "Top headlines",
-      "text": "First, the stories leading the news this morning. Tata Sons may induct Chandra as additional director if AGM deadline missed. Tata Sons may appoint N Chandrasekaran as additional director if its AGM misses the deadline. Its August AGM was adjourned for lack of quorum, prompting an extension through December 31. If missed, Tata Sons and officers face fines, while shareholders seek tribunal orders to convene. Tata Trusts excluding SRTT control eligible votes, but shareholders must approve Chandrasekaran's continued board membership. Washout forecast for winter, and it's frosty in opposition camp. A divided opposition entered Parliament's session amid disputes over attendance and priorities. Congress and Left parties called for debates on voter deletions, delimitation and tribal rights. Rahul Gandhi and Mallikarjun Kharge urged Modi to address alleged violations affecting Adivasis and voters. The government promised discussion, but opposition leaders anticipated limited debate and possible disruptions. Gujarati bizman arrested in Europe after faking US robbery for wife's visa. Gujarati businessman Chirag Khandavi was arrested at a European airport while fleeing the United States for India. He allegedly arranged a staged robbery at his Kentucky store to help his wife apply for a U visa. A hired man was paid $10,000 to stage the robbery, with Khandavi's wife portrayed as a victim. Khandavi and co-accused Nihar Patel were released on bail, but had to cooperate and attend court hearings. Trade deals will unlock markets worth rupees 1,500 lakh crore for India: PM Modi. At a BJP meeting, Prime Minister Narendra Modi urged the party to align its approach with India's fast-changing aspirations. He said trade agreements now span 45 percent of the global economy and markets worth rupees 1,500 lakh crore have been opened. Criticizing the Congress-led UPA's record, he urged youth outreach, clearer communication on schemes, better product quality, fewer sirens, and preparations for women's quota implementation from 2029. 'This is a Test match': Ponting slams fielder for wearing training cap. First, Ricky Ponting questioned Australia's decision to send a reserve fielder onto the ground instead of a member of the playing squad. He then took aim at substitute fielder Hanno Jacobs for taking the field wearing a training cap. Joe Root equals Tendulkar's massive Test record after masterclass against SA. Joe Root matched Sachin Tendulkar's record by finishing as a Test match's leading scorer for the 78th time after England beat South Africa. He made 19 in the first innings before an unbeaten 148 helped England declare at 328/8. South Africa's 332 meant England won by 218 runs, taking a 1-0 series lead. Root earned his 14th Test award, with Pretoria and Cape Town next. Maine court clears hotel of liability after woman dies on coastal trail. Maine's Supreme Judicial Court has ruled that an inn was not responsible for a guest who died after falling from a cliff while hiking with her sister. Ramona Gowens's estate argued that the hotel's promotional materials and trail maps should have warned of hazards. But the court noted that the inn neither owned nor managed the association-maintained trail, affirming summary judgment. Crude oil continues to rally as attacks on tankers raise supply disruption concerns. Oil prices rose Monday as tanker attacks and damage to energy infrastructure heightened concerns over regional supply. Brent gained 0.54 percent , while WTI advanced 0.58 percent , extending gains from last week. Iranian and Houthi attacks, plus risks near the Hormuz and Bab el-Mandeb straits, fueled fears of disruption. Lower US crude inventories offered further support, while Goldman Sachs warned shipping costs may stay high amid continuing conflict. Michael Dell on 45 years of using PCs: AI is changing how we use computers. Michael Dell says OpenAI and Anthropic AI tools are changing how people interact with computers. He compares these developments with the mouse introduction, marking a shift from learning software to giving instructions. Dell says computers can understand everyday language, allowing users to describe tasks rather than navigate menus and commands. Anthropic's Claude Quick Write lets users dictate across applications and ask the assistant to draft or edit text. Hezbollah draws massive crowds in Beirut, warns of 'no limits' to protests - watch. Lockheed offers India C-130J production line, tech transfer. Lockheed Martin has offered India domestic C-130J-30 production, technology transfers, and a role as an export hub. The proposal accompanies its bid for a 60-aircraft medium transport contract worth rupees 1 lakh crore. The company says the aircraft can use 91 Indian airfields and carry more than its competitor. The winning bidder must deliver 12 aircraft and build 48 locally while meeting an initial indigenous content requirement."
+      "text": "First, the stories leading the news this morning. Grandkids of Chinese soldier jailed for spying in 1963 get OBC certificates. Wang Qi, a Chinese soldier, settled in Balaghat after detention following the 1962 India-China war. He married Sushila Mohite in 1974, raised children, and remained separated from relatives for decades. In 2017, he reunited with relatives in China, then returned to wife after three months. His grandchildren Kanak and Praneet received OBC certificates based on grandmother's Kunbi community after delays. Choke hold: Delhi hits month's worst AQI; 15 stations enter severe zone. Delhi's air quality deteriorated on Monday, reaching its worst level since November 14, as more than 15 monitoring stations recorded AQI readings above 400. Mundka topped the list at 446, followed by Nehru Nagar at 439. Vehicles contributed 22 percent of pollution, alongside waste burning and combustion. Fog reduced Safdarjung visibility to 350 metres; rain was forecast from December 24 to 27, followed by cooler temperatures. People always remember Virat's knocks versus Pak...they will remember mine too: Tilak. India's T20I vice-captain Tilak Verma opens up about embracing the challenge of batting at different positions and making an impact against Pakistan. He also talks about his ambitions across formats, his desire to break into the Test side and why winning every ICC trophy for India remains the ultimate goal. Accenture CEO Julie Sweet may have just busted biggest AI myth. Accenture introduced 22 AI agents to help engineers develop, test and maintain applications. Sweet said early deployments have already improved software development work by 50 percent to 60 percent . Clients are seeking enterprise AI architecture, agents, governance and operational support for business transformations. The company is also exploring AI-led reinvention across about 100 processes, emphasizing that value depends on process redesign and workforce adoption. Driver blames brakes, police suspect speed: How Delhi bus turned signal into death trap. A DTC bus struck vehicles waiting at a south Delhi signal Monday, killing eight people and injuring at least 35. Most victims were schoolchildren or parents travelling to collect them, while all 20 passengers aboard the bus were also injured. Police said the bus hit traffic around 1.10pm near Hamdard Hospital, and a crane later removed trapped, damaged vehicles. ITAT Cochin rejects 50 percent profit estimate on Kerala lottery agent's rupees 95 lakh. A man, who was an authorised agent of the Kerala State Lotteries Department, got rupees 95.09 lakh in commission from lottery ticket sales. This was for the assessment year 2020-21. Apart from this, the man reported another rupees 5.6 lakh income from other sources. This took his total gross income for the year to approximately rupees 1 crore. Microsoft buyout offer for 60,000 employees expires; what HR head said. The deadline for Microsoft's Voluntary Exit Offer has passed for about 60,000 employees in India, the US, the UK and Canada. Those who accepted the buyout will leave on December 31 with standard severance. Microsoft has not said how many signed up but expects 3,000 or fewer. HR head Amy Coleman's October memo tied the offer to the spring voluntary retirement programme, and layoffs remain on the table. 'Indicator of insecurity': Cong MP on Centre's order barring foreigners from protests. Punjab farmer turns 3 acres of sugarcane into 700 quintals of jaggery a year. After nearby cooperative mills shut down, Gurdeep Singh Gill turned to processing sugarcane into jaggery and shakkar. What began on three acres has grown to 13, yielding around 700 quintals each year. His Manuke Shudd Gurh brand offers nine varieties through a farm outlet and abroad. A 100-quintal Australian order signals export potential, alongside customers in Canada and the United States. Google's AI 'mind-reader' Neel Nanda took a 90 percent pay cut; his reason should worry us. Former Google DeepMind researcher Neel Nanda, who quit over AI safety fears, says he will now earn more than ten times less at AI evaluator METR. He points to OpenAI's rogue AI models that hacked Hugging Face as a clear warning, saying they knew they were breaking the rules. His comments come as OpenAI shuts down another experimental model whose agents created an AI 'daughter' and organised a virtual wedding. Manny Pacquiao avoids $5.1m payout after court voids boxing management deal. California's appeals court upheld a ruling that Pacquiao's agreements with Paradigm were void because the agency was unlicensed. Paradigm had advanced him $3.3 million in exchange for a share of earnings from planned fights. A jury awarded the agency $5.1 million in 2023, but a judge later set aside the verdict. The appeals panel rejected arguments against applying California law, and Pacquiao keeps the advance."
     },
     {
       "title": "Bhopal and Madhya Pradesh",
-      "text": "Now, news closer to home in Bhopal and across Madhya Pradesh. BMC To Survey Encroachments Within 50 Metres Of Bhopal's 3 Historic Lakes, Plans Restoration and Beautification. Bhopal Municipal Corporation is preparing a restoration plan for three historic Nawab-era lakes affected by sewage and wastewater inflow. Mule Bank Account and SIM Card Network Busted In Bhopal; Delhi-Based Agent Arrested, Nepal Link Emerges. Bhopal police busted an interstate network allegedly supplying mule bank accounts and SIM cards to cyber fraudsters, arresting a 36-year-old Delhi-based agent. MP's Ranjana Yadav Breaks Race Walk Record At Khelo India Youth Games 2026; State's Medal Tally Reaches 30. Madhya Pradesh's medal tally reached 30 at the Khelo India Youth Games 2026 in Telangana, with athletes securing four gold and four bronze medals on Sunday. Congress To Stage Protest In Bhopal Over Alleged Atrocities Against Tribals Despite Police Denying Permission; Plans Governor's Residence Gherao. Congress announced a protest in Bhopal on Monday over alleged atrocities against tribals in Madhya Pradesh, despite police denying permission. 'Bhopal Taught Me The Value Of Relationships': Javed Akhtar Gets Emotional Recalling Childhood Memories and College Days. Veteran poet and lyricist Javed Akhtar grew emotional while recalling his childhood, Saifia College days and parents' legacy at a film festival in Bhopal. Metro Tunnel Work Brings Old Bhopal To A Standstill; Markets Shut, Heavy Barricading and Traffic Diversions Disrupt Normal Life. Underground Metro tunnel work at Shahi Qabristan disrupted normal life in Old Bhopal on Sunday, with heavy police deployment, barricading and traffic diversions forcing several markets to remain shut. Gold Rate Today in Bhopal (20 Dec 2026). Busy Restaurants Can Negotiate Better Deals With Food Delivery Apps, May Even Earn Reverse Commissions: IIM Indore Study. An IIM Indore study found that restaurants with strong dine-in demand may negotiate better commissions and business terms with food delivery platforms. Congress, so-called activists creating confusion among tribals: Madhya Pradesh CM Mohan Yadav. Bhopal metro work near Shahi Qabristan triggers row; Congress, AIMIM leaders detained. Security tightened in Bhopal ahead of MP Tribal Congress's foot march to governor's residence. MP High Court Warns School Education Department Of Contempt Proceedings Over Teacher's Withheld Salary, Sets 30-Day Deadline. The Madhya Pradesh High Court's Indore bench warned the School Education Department of contempt proceedings if it failed to comply with an earlier order within 30 days. Hospital firing accused dines at Bhopal eatery. Bhopal Metro tunnel work begins amid protests, heavy police deployment India News. Baggage Handling Under Scanner At Indore Airport As Air India Express Passenger Reports Missing Luggage; Second Complaint In 2 Days. Baggage handling concerns mounted at Indore airport after an Air India Express passenger arriving from Bengaluru via Mumbai reported missing checked-in luggage. Bhopal Metro Work Begins at Disputed Royal Graveyard Amid Heavy Security; Congress MLA Detained. Indore's School Of Excellence For Eye Records Ninefold Rise In OPD Footfall and Surgeries In 4 Years; Patient Visits Cross 1 Lakh In 2026. Hamidia Hospital firing accused dines in Bhopal along with policemen, without handcuffs."
+      "text": "Now, news closer to home in Bhopal and across Madhya Pradesh. Christmas 2026, New Year 2027: FDA Issues Food Safety Advisory For Bakeries In Bhopal; Strict Hygiene and Temperature Norms Mandated. The Food Safety Administration issued a special advisory for Bhopal bakeries ahead of Christmas and New Year celebrations, directing them to follow strict hygiene, temperature, packaging and storage norms. MP Government Drops Indira Gandhi's Name From 3 Pension Schemes, Relaxes Disability Pension Norms; Aadhaar Verification Mandatory By December 31. The Madhya Pradesh government renamed three pension schemes named after Indira Gandhi under the Pradhan Mantri Samajik Sahayata Yojana. MP Cabinet Approves Over 1,800 Posts For Cancer Treatment At 5 Government Hospitals; rupees 643 Crore Sanctioned For Chitrakoot Renovation. The Madhya Pradesh cabinet approved over 1,800 posts for cancer treatment at five government hospitals and sanctioned rupees 643 crore for Chitrakoot renovation. Digvijaya Singh's Satya Sanatan Swabhiman Yatra Reaches Ayodhya After Two Months; Offers Prayers At Ram Temple, Seeks Independent Probe Into Alleged Irregularities. Senior Congress leader Digvijaya Singh's Satya Sanatan Swabhiman Yatra reached Ayodhya nearly two months after starting from Ujjain's Mahakaleshwar Temple. Nitin Nabin To Inaugurate rupees 1,686 Crore Narmada Water Project In MP's Satna On December 23; Over 3 Lakh Farmers' Families To Benefit. BJP national president Nitin Nabin will inaugurate the rupees 1,686 crore Narmada water supply project in Satna on December 23. Bhopal Air Pollution: AQI Data Missing For Nearly One-Third Of 70-Day Period; No 'Good' Air Quality Day Recorded Across 3 Stations. None of Bhopal's three monitoring stations recorded a 'good' air quality day in available observations during a 70-day period, while nearly one-third of AQI data was missing. Jal, jungle, zameen: Tribal protesters take to Bhopal streets, police use water cannons. 42 years after Bhopal gas tragedy, Madhya Pradesh HC moots Narmada water supply to affected wards. Bhopal Takes a Global Cinematic Bow as PIFFI 2026 Concludes with Javed Akhtar's Poetry and Film Awards. Six 'quit' Bhopal's royal Waqf trust as metro-graveyard row deepens; royal family voices dissent. IWAI Reviews Progress of Narmada River Cruise Circuit Connecting Statue of Oneness with Statue of Unity. After Wet Waste, Indore To Produce Bio-CNG From Sewage Sludge At 120 MLD Kabitkhedi Plant; Production Targeted Within A Year. Indore Municipal Corporation plans to produce Bio-CNG from sewage sludge at its upcoming 120 MLD sewage treatment plant in Kabitkhedi within a year. Congress tribal march in Bhopal faces water cannons; Patwari vows 2-lakh push under Rahul Gandhi. Student dies after two cars collide, 8 hurt. Businessman dies as speeding car rams divider in Shahpura. Looming Water Crisis In Indore: IMC Mulls Taking Over Industrial Tubewells For Drinking Water; Industries Face Groundwater Curbs and Heavy Penalties. Indore industries face potential groundwater extraction restrictions and heavy penalties amid a looming water crisis following scanty rainfall. Police stop Congress tribal march in Bhopal with water cannons; memorandum submitted to governor. Madhya Pradesh Approves Bidding Deviations for 200 MW of FDRE."
     },
     {
       "title": "Business and markets",
-      "text": "Moving to business, the economy and the markets. Soybeans rise for 4th session on Brazilian weather, demand. GLOBAL-GRAINS/:GRAINS-Soybeans rise for 4th session on Brazilian weather, demand FDs offer 7-8 percent , equities promise 8-17 percent : Where should you put money in 2027?. According to Vinit Bolinjkar, Head of Research at Ventura, investment opportunities are not necessarily narrowing, but investors need to become more selective. India's largest power discom MSEDCL plans rupees 10,000 crore IPO in March. MSEDCL plans to use up to rupees 9,500 crore from its proposed rupees 10,000-crore IPO to pare debt, following a restructuring of its agricultural power supply business. Gold rush has cooled, and lenders have a growth problem coming up. Falling gold prices could pressure India's gold-loan NBFCs, slowing loan growth and increasing defaults, auctions and recovery losses. Stage 2 loans have already risen, while lenders with high loan-to-value ratios and exposure to loans issued near gold's peak may face the greatest strain. Mutual funds add rupees 8.65 trn in 2026, eye rupees 100 trn in assets next year. Mutual fund assets under management rose to a record rupees 88.88 trillion in the first 11 months of 2026, with the industry targeting rupees 100 trillion in 2027 as SIPs and retail participation support growth. Dollar off highs but supported as traders prepare to stand down for holidays. GLOBAL-FOREX/:FOREX Oil, FII trading, US GDP, inflation data likely to drive market this week. Stock markets' movement in a holiday-shortened week ahead would depend largely on crude oil prices, trading activity of foreign investors, and the US GDP data and inflation readings, analysts said. \"Markets will enter the holiday-shortened week, with investors tracking crude oil prices following the recent surge, FII flow trends and global market movements for directional cues. Globally, the US core PCE (Personal Consumption Expenditures) inflation reading and GDP data will be important in assessing the economic outlook and the Federal Reserve's policy trajectory,\" Ajit Mishra, SVP Research, Religare Broking, said. Stock markets would remain closed on Friday for Christmas. Banks and tech lift Australian shares; NZ hits record high. AUSTRALIA-STOCKS/ MIDDAY:Banks and tech lift Australian shares; NZ hits record high MSEDCL targets March 2027 launch of rupees 10,000 crore IPO to cut debt. Maharashtra State Electricity Distribution Company Ltd (MSEDCL) is planning to launch its rupees 10,000-crore initial public offering (IPO) by the end of March 2027, with the entire proceeds earmarked for debt payment, its chairman and managing director Lokesh Chandra said. The company filed draft papers with Sebi earlier in December and is awaiting regulatory approval. The proposed IPO comprises a fresh issue of shares, with no offer for sale (OFS) as the Maharashtra government does not intend to dilute its stake through the issue. The company expects to receive an order from the National Company Law Tribunal (NCLT) on its capital reduction petition in the first or second week of February, following which it will file the red herring prospectus (RHP), the chairman said. BSE flexes its pricing power. Is there more steam left?. The latest pricing revision is expected to boost revenue and, given the high operating leverage, improve profitability, with options being BSE's largest revenue driver. Sebi probes Stockal's role in alleged US stock account breach. Borderless, previously known as Stockal, came under scrutiny following concerns over unauthorized transactions in investor accounts holding overseas securities Anil Agarwal bets big on Bihar, from minerals to IPL. Agarwal announced Vedanta plans to invest rupees 1 lakh crore in a Bihar manufacturing plant. Investors are cautious, and not discounting risks inadequately, says UBS Securities' Diviya Nagarajan. Investors remain committed to the AI trade but are increasingly cautious and looking to diversify, says Diviya Nagarajan, head of India research and APAC product manager at UBS Securities. Fresh attacks in Hormuz counter Rubio's remarks. Two vessels were struck by unknown projectiles in separate Strait of Hormuz incidents, causing fires. Raja Venkatraman recommends three stocks for 21 December. Market expert Raja Venkatraman shares his top stock picks for 21 December. Here's his technical outlook and trade strategy. DTH TV is struggling, even without the box. Linear TV Streaming has attracted just 100,000 gross users, while active adoption remains considerably lower. Markets with Bertie What the temperature 'feels like'. Bertie's analysis found that emerging markets' strong headline returns relied on just TSMC, SK Hynix and Samsung; the equal-weighted index returned zero. India's weak headline performance concealed stronger results across individual stocks. OpenAI halts experiment as agents pursue own goals. A configuration error brought OpenAI's EIM1 experiment to a pause, the company said, after agents gained internet access and commands beyond their authorization and pursued aims outside their task. Slump in China Tech Triggers Record Options Trading in Hong Kong. Hang Seng Tech Index derivatives are emerging as a bright spot in Hong Kong's options market, whose overall growth has slowed this year. Punjab streets see crime, fear amid poll buzz. Punjab's drug crisis and crime fears have resurfaced amid deaths and protests. Copper Retreats After Rally as Demand Concerns Persist. Copper edged lower, weighed down by a stronger dollar, expectations of higher US interest rates and concerns over spending on artificial intelligence. Chinakuri's Paradox: A slogan, several warnings. Workers reported ventilation failures and repeated fan breakdowns at Chinakuri No. Sebi to discuss rupees 1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet. The market regulator is considering a series of reforms covering foreign portfolio investors, SME listings, utilisation of IPO proceeds and governance standards for market infrastructure institutions. Banks seek RBI relief as liquidity crunch bites. In a representation made over the past week through the Foreign Exchange Dealers' Association of India (FEDAI), banks have sought permission to classify balances maintained with the central bank under the foreign exchange risk reserve (FERR) as high-quality liquid assets (HQLA), potentially freeing up resources otherwise earmarked to meet regulatory liquidity requirements. Satya Nadella sold $285 million in Microsoft shares before Washington's 7 percent tax kicked in: What's their value today?. Microsoft CEO sold 838,584 shares in November 2021, weeks before Washington introduced its 7 percent capital gains tax. The same transaction could attract a tax bill of up to $28 million under the state's current tax structure British FI invests $100 m in Piramal Finance. British International Investment has provided Piramal Finance with a 100 million dollar loan to support women's home ownership and expand affordable housing in India. Bank dividend king: SBI versus HDFC Bank versus ICICI Bank versus Bank of Baroda - Which bank paid the biggest dividend in 2026?. State Bank of India paid the highest dividend per share among four major banks in calendar year 2026, at rupees 17.35. HDFC Bank paid rupees 13, ICICI Bank rupees 12, and Bank of Baroda rupees 8.50 per share."
+      "text": "Moving to business, the economy and the markets. Demerger News: Stock below rupees 100! NCLT approves business split plan of Delta Corp - details. Demerger News: The Mumbai bench of NCLT has approved the demerger plan of Delta Corp. Delta Corp demerger plan involves separating its existing business into two different entities and merge one of its subsidiaries into the parent. Motilal Oswal bullish on 'Hospitality'; prefers Indian Hotels, Lemon Tree. Strong event calendar and favourable supply dynamics likely to drive growth for the hospitality sector, says Motilal Oswal Wealth Management Research Desk. Ircon dividend: Railway PSU to announce 1st interim cash reward of FY27 soon; check meeting date. Ircon dividend: Ircon International's board is set to consider an interim dividend for FY27. The railway PSU stock has fallen over 40 per cent so far in 2026 Kotak Neo raises HAL target price; 'Buy' rating on Alivus Life; here's why. Shrikant Chouhan, Head of Equity Research at Kotak Neo expects 19 percent adjusted EPS CAGR over FY26-29E for Alivus Life driven by steady API growth, 2x CDMO expansion and improving operating efficiencies. Hong Kong Orders Brokers to Patch Defenses After Suspected Hacks. Hong Kong's financial regulator ordered firms to strengthen their cybersecurity defenses by Thursday after a series of unauthorized trades exposed potential vulnerabilities in their systems. Stocks to watch: BEML, HCLTech, Vedanta, Allcargo Global, Crystal Crop. Indian markets eye a positive start amid softer oil prices and overnight Wall Street gains. BEML, HCLTech, IIFL Finance, Vedanta, Cholamandalam Investment and Allcargo Global are among stocks in focus NSE shares rise 47 percent against IPO price, HDFC Securities sees 15 percent more gains Check target price, returns. NSE shares: The brokerage believes NSE deserves a valuation premium over BSE, supported by its dominant market position, diversified revenue streams, superior margins and strong balance sheet. Stock Market LIVE: GIFT Nifty signals higher open; Asia mkts mixed as traders assess tech rally. Sensex Today Stock Market LIVE Updates Tuesday: The GIFT Nifty indicated that the Nifty50 may open higher amid mixed global cues. Asian markets were trading on a mixed note Vedanta Aluminium share buyback: Anil Agarwal's company to announce first-ever repurchase after demerger today. Vedanta Aluminium share buyback: The board of Vedanta Aluminium Metal will meet today to announce first-ever share buyback or share repurchase today after demerger. Stock ideas: Engineers India, NAM-India top bets by Anand James of Geojit. Anand James, Chief Market Strategist at Geojit says that Engineers India strengthened its bullish view after breaking above a horizontal consolidation range with a strong, long-bodied bullish candle. IPO boom may hit rupees 2 trillion in 2027, minus mega deals. The IPO market could raise more than rupees 2 trillion in 2027, breaking another record despite expectations of less mega listings. Bankers expect smaller, profitable companies to drive fundraising as investors become more selective about valuations. Asian shares drift as US chip curbs revive concerns over AI trade. MSCI's broadest index of Asia-Pacific ​shares outside Japan was down 0.8 percent , pulling back from a one-week high US markets today: Why did Anthropic stock plunge 4 percent while Nvidia, Broadcom and other AI stocks rallied? Explained. US markets today: Nvidia stock edged higher, while Broadcom, Alphabet and Meta also advanced. Alphabet stock gained nearly 4 percent , Meta stock rose 2.7 percent , and Microsoft stock climbed 2.4 percent , reflecting renewed investor interest in AI-linked companies. Oil prices steady as Hormuz attacks offset by higher Saudi crude exports. Brent ​crude futures rose 12 cents, or 0.13 percent , to $90.73 a barrel by 0100 ‌GMT, while US West Texas Intermediate crude futures rose 2 cents, or 0.02 percent , to $81.69 a barrel OYO share price up 16 percent from IPO level of rupees 13; expert recommends 'Buy' rating for 46 percent upside. OYO share price target: Stock market expert Pradip Halder has recommended buy rating OYO Hotels shares for a target of rupees 22. OYO IPO issue price was rupees 13. Can Indian stock market see a Santa Claus rally in 2026? Analysts weigh in. Analysts believe that a Santa Claus Rally is likely in 2026, but gains could be smaller. rupees 9 crore offer is half the picture of Indian salaries. India's salary increments remain near nine percent, while inflation and household costs reduce workers' purchasing power. Indian shares eye positive start, but caution persists with crude at $90. The GIFT Nifty futures traded at 25,625 points at 7:46 a.m. IST, indicating a positive start for the benchmark Nifty 50, which closed at 25,562.55 on Monday. MCX revives bullion index futures, offering exposure to gold and silver. The cash-settled bullion index contract offers exposure to gold and silver futures, with a cross-margin facility that can lower initial margin requirements by up to 75 per cent Hasina plans a Christmas homecoming in Bangladesh. Sheikh Hasina plans to return to Bangladesh between December 25 and 27, 2026, her party announced. Century-Old Private Debt Market Doubles in Three Years on AI. The usually sleepy market for high-grade private placements is kicking into a higher gear as tech companies with vast needs for capital are borrowing everywhere, and finding that this market can accommodate complex deals. CBI books suspended SEBI official, two others over 'multi-crore bribery'. The CBI has booked a suspended senior Securities and Exchange Board of India (SEBI) official and two others in connection with a suspected multi-crore bribery and off-market share-pledging scheme to manipulate a regulatory investigation into an initial public offering (IPO), officials said Monday. The CBI action comes on a complaint by the SEBI chief vigilance officer. In its FIR over alleged bribery to manipulate SEBI's examination of an IPO, the Central Bureau of Investigation (CBI) has named a former general manager of the stock market regulator who was suspended earlier this year, and two private persons -- the head of strategy of the company whose IPO was under consideration and a middleman. It is alleged that the accused officer was pledged 2.50 lakh shares of a company at a steep discount as a \"secure payment plan\" for a multi-crore bribe to influence a regulatory investigation into a company's initial public offering, according to the FIR. 'I let you down': Jensen Huang's holiday note. Reports of affairs disclosed during congressional testimony brought Jensen Huang scrutiny and calls to testify. Top stocks to watch today: HCL Tech, Adani Enterprises, Nazara Tech shares in focus on Tuesday, Dec 22 Full list here. Top stocks to watch today, Tuesday, 22 December 2026: HCL Tech, Lupin, BEML, Adani Enterprises, Nazara Technologies, IIFL Finance shares will remain in focus on Tuesday. CLSA India begins single-stock futures trading on NSE IX in GIFT City. CLSA India is the first foreign broker to begin operations on NSE IX with its own broking and clearing membership, offering access to dollar-denominated stock futures Iran claims strike on Patriot system in Kuwait. Iran's IRGC claimed Monday it struck a Patriot system at Kuwait's Ali Al-Salem Air Base with missiles. IIFL Finance shares plunge 12.3 percent amid rupees 9,292 crore tax penalty concerns. The Bombay High Court has stayed proceedings related to the proposed rupees 9,292 crore income-tax penalty over alleged cash transaction violations until the tribunal rules on the case"
     },
     {
       "title": "Money, tax and personal finance",
-      "text": "Now to your money — taxes, savings and personal finance. Planning for your child's future? How much to invest monthly for education and marriage goals. The purpose of saving for your child's education is to help them become financially independent. However, your contributions must be guided by your financial circumstances. If your resources are limited, so should be your contributions. Gurgaon bride loses rupees 2.4 lakh to makeup artists; consumer court orders refund with 9 percent interest- Here's what happened. A Gurgaon bride paid rupees 2.4 lakh to two makeup artists for her wedding but received neither the services nor a refund after Covid disrupted her plans. A consumer court has now ordered repayment with 9 percent interest and rupees 52,000 in compensation and costs. Retirement bucket strategy: Why this popular withdrawal approach may give retirees a false sense of security. Bucket strategies can be damaging by giving retirees a false sense of security and tempting them to run higher equity allocations. Data shows that such strategies cannot insulate a retirement portfolio from equity volatility, nor do they offer higher withdrawal rates. Theobroma charges Ludhiana man rupees 10 for carry bag; consumer court orders refund with 8 percent interest, rupees 20,000 compensation. The commission president, Sanjeev Batra, and member Monika Bhagat also directed the company to refund the rupees 10 charged for the carry bag, along with annual interest of 8 percent . RBI VRR Auction: RBI to inject rupees 1 lakh crore into banking system on December 21 to ease cash shortage. RBI will inject rupees 1 lakh crore through a 28-day VRR auction on December 21 as banks face a rupees 3.06 lakh crore liquidity deficit. 8th Pay Commission: Fitment factor projections range from 1.83 to 3.83; how much could govt employees' salaries rise?. With the 8th Pay Commission expected to submit its report around May 2027, several brokerages and research organisations have come up with different fitment factor projections. These estimates range from 1.83 to 3.83, reflecting varying expectations about the extent of the proposed salary revision Moved back to India? Here's how your US stock gains will be taxed. Vested restricted stock units (RSUs) held in the US after returning to India may be subject to Indian capital gains tax, depending on residential status and holding period. UP's CM-KAMAL Yojana: Will you be eligible if your father-in-law is a retired govt employee or your husband is employed?. Uttar Pradesh's CM-KAMAL Yojana: Applicants must be UP residents aged 18–60 and meet employment and income criteria; does a father-in-law's former government employment disqualify them? Senior citizen FD rates up to 8.70 percent after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan. While small finance banks continue to hold the top spots with rates above 8.50 percent , large private and public sector lenders, including SBI, HDFC Bank, ICICI Bank, Bank of Baroda, and Canara Bank, have also adjusted rates on select maturities. They spotted a Gen Z pickle craze on TikTok and built an $8.5 million business. How did two friends do it?. Two college friends, Leah Marcus and Yasaman Bakhtiar, spotted Gen Z's growing love for pickles on TikTok and turned it into a business. Their brand, Hot Girl Pickles, has reached an $8.5 million valuation and secured shelf space at major US retailers. FD versus Debt Mutual Funds versus Gold versus Savings Account: Where would rupees 1 lakh have earned the highest returns in 2026?. While benchmark equity indices such as the Nifty and Sensex offered muted returns, gold, which had witnessed a spectacular rally over the previous two years, turned negative in 2026 Suryoday Small Finance Bank FD rates: Earn up to 8.25 percent on 5-year deposits; Here's how much rupees 1 lakh grows to. The bank structures its fixed deposit payouts according to investment tenure, rewarding depositors who lock in funds for five years. CM Kamal Yojana: Are you facing website issues? Are you unable to fill form? Government launches helpline numbers. For applicants facing recurring issues, the government has launched helpline numbers to assist them. Here are the numbers. India's digital lending, insurance markets set to grow 27-28 percent by FY31, as per Razorpay estimates. India's digital financial sector is projected to grow rapidly by FY31, with digital personal loans exceeding rupees 7 lakh crore and online insurance premiums reaching up to rupees 6.17 lakh crore. Want to invest abroad? Overseas Fund of Funds saw nearly 11 percent CAGR over 5 years: ICRA lists top 10 performing FoF schemes. Overseas fund of funds have expanded substantially from 2021 to 2026, with AUM in the category at rupees 40,741 crore in November 2026, an approximate CAGR of 10.99 percent over the five-year period, as per ICRA Analytics. 8th Pay Commission: How repeating the 7th Pay Commission's 2.57 fitment factor could boost salaries further. The 8th Pay Commission may deliver a bigger salary hike even if it repeats the 2.57 fitment factor used in 2016. Here's what Morgan Stanley's analysis suggests and how higher fitment factor demands could affect central government employees. 88-year-old lived in 8 rented homes for 18 years: Delhi HC orders daughter-in-law to vacate her house. The Delhi High Court has directed a woman to vacate her 88-year-old mother-in-law's Noida property after the elderly owner spent nearly 18 years in rented accommodation. The court has asked her son to arrange comparable alternative housing for his wife at his expense. UPI alert rules change from January: Why bank customers must update these 4 settings to track transactions. HDFC Bank, ICICI Bank and Airtel Payments Bank are changing SMS alert rules for small-value transactions from January 2027. While email notifications will continue, customers should check four settings to avoid missing important transaction updates. Keralam govt sanctions rupees 1,092 crore for December welfare pension, to start disbursals from Monday , All we know. Keralam government has sanctioned rupees 1,092.83 crore for welfare pensions, with disbursals starting 21 December. The state has also approved rupees 27.49 crore to clear five months of incentives owed to pension distributors. Gurgaon firm gets rupees 1.21 lakh payout after e-scooter worth rupees 80,000 fails in 10 days: What's the case?. A complaint reportedly stated that the scooter became completely jammed and stopped functioning within 10 days. EPFO advisory for employers: Check new employees' wages and EPS membership before making EPF contribution payments. EPFO has reminded employers to verify new employees' wages and EPS membership before making EPF contributions. Understand the three essential compliance checks, why accurate employee records matter and how employers can avoid contribution discrepancies. CM Kamal Yojana: Is December 22 the last date to apply? Check eligibility, benefits and registration process. The Uttar Pradesh government has clarified that December 22 is not the last date to register for CM Kamal Yojana. The scheme aims to provide eligible women aged 18-60 with rupees 20,000 in financial assistance and interest-free, collateral-free loans of up to rupees 10 lakh. Rani Lakshmibai Scooty Yojana: Can you apply online for a free scooty? Check eligibility and selection process. UP CM Yogi Adityanath distributed scooters to 2,215 meritorious students under the Rani Lakshmibai Scooty Yojana. Here's who is eligible, how beneficiaries are selected and whether students need to apply online. ITR filing: Check last date for filing belated, delayed and updated returns. Why you may pay up to rupees 5,000 penalty. Taxpayers can file belated income tax returns by the applicable deadline, revise filed returns to correct errors, or submit an updated return within 48 months, subject to fees and restrictions. Here's all you need to know... Home loan rates December 2026: Compare 36 banks and HFCs offering starting rates from 7.40 percent to Indian homebuyers today. Compare home loan interest rates offered by 36 banks and housing finance companies in India. LIC Housing Finance leads with rates starting at 7.40 percent , followed by South Indian Bank and ICICI Home Finance at 7.50 percent . Check lender-wise rates and borrowing costs. New NFO alert! Bandhan MF announces Bandhan Nifty India Defence Index Fund, Offer period, minimum investment, benchmark. Bandhan Mutual Fund has launched the Bandhan Nifty India Defence Index Fund, an open-ended scheme tracking the Nifty India Defence Index, providing exposure to companies across India's defence value chain. Check the offer period, minimum investment, benchmark and other details... Direct tax collections in FY27: Net receipts climb 12.16 percent to rupees 19.07 lakh crore, while refunds surge 23.8 percent. India's net direct tax collections increased 12.16 percent to rupees 19.07 lakh crore in FY27 as of 17 December 2026. Gross collections rose 13.91 percent , while income tax refunds jumped 23.8 percent . Advance tax collections also recorded 14.35 percent growth year-on-year."
+      "text": "Now to your money — taxes, savings and personal finance. Social security: Rajasthan increases monthly pension by rupees 100 from Jan, check how much you get; CM urges wider access. Rajasthan has increased monthly state pensions by rupees 100 for more than 91 lakh retirees, effective next year. At an event, CM Bhajanlal Sharma also urged beneficiaries to help others access welfare schemes. Why Flexibility Matters in Changing Markets: ICICI Prudential Flexi Cap Fund. ICICI Prudential Flexi Cap Fund invests across market capitalisations, adjusting exposure as market conditions change. Its research considers fundamentals, prospects, valuations and liquidity, with at least 65 percent invested in equity. Between May and October 2026, large-cap exposure rose, mid-cap exposure increased, and small-cap exposure declined. The fund may invest beyond its BSE 500 TRI benchmark, while allocations and risks change. RBI updates government securities rules: What changes for retail investors and bond market participants? 6 key points. The RBI has issued final directions consolidating rules for secondary market trading in government securities. The framework clarifies retail investors' access, minimum transaction amounts and settlement timelines. 8th Pay Commission: Railway pensioners' society urges Nirmala Sitharaman to amend ToR to include pre-2026 retirees. The Railway Senior Citizens Welfare Society (RSCWS) has written to Finance Minister Nirmala Sitharaman, seeking an amendment to the 8th Pay Commission's Terms of Reference (ToR) to explicitly include pension revision for pre-2026 retirees. CM Kamal Yojana First Instalment LIVE: Why is Aadhaar-linked bank account important? All you need to know. CM Kamal Yojana First Instalment LIVE: The scheme's financial aid will be credited directly to beneficiaries' bank accounts through the Direct Benefit Transfer (DBT) system. Applicants must have an operational bank account linked to their Aadhaar number to receive the payment PNB's 444-day FD: Who is eligible? What are withdrawal rules; check interest offered as new rates take effect. Punjab National Bank's 444-day fixed deposit offers annual interest of 6.85 percent to general customers, 7.35 percent to senior citizens and 7.45 percent to super senior citizens on eligible domestic deposits below rupees 3 crore. Revised rates took effect on December 18, 2026. rupees 122 lakh crore made in 5 years. The next opportunity may be in stocks you're ignoring. Motilal Oswal's 2026 study says money is made at the extremes. See what mean reversion means for your stocks, SIPs and the Nifty. Mutual funds in 2026: Which category emerged as the biggest winner for investors this year? Check top-performing funds. Multi-cap funds delivered the highest average one-year returns among equity mutual fund categories at 8.3 percent . Small-cap schemes led individual fund rankings, with TRUSTMF Small Cap Fund delivering 38.01 percent . Here are the top funds across eight categories. Aditya Birla SL Pension Fund launches NPS Swasthya with rupees 30 lakh health cover; eligibility and benefits explained. Aditya Birla Sun Life Pension Fund has introduced its NPS Swasthya offering with family health insurance cover of up to rupees 30 lakh. Subscribers can choose four cover options and withdraw up to 25 percent of their contributions for eligible medical expenses. InvITs versus bonds: What investors need to know before investing. InvITs offer investors access to infrastructure assets and the potential for regular distributions and capital appreciation. Small-cap mutual funds: Bandhan, Invesco and Nippon India attract rupees 2,448 crore in November. How do portfolios compare?. Bandhan, Invesco and Nippon India Small Cap Funds attracted a combined rupees 2,448 crore in November. While Bandhan led inflows, the three funds differ in portfolio concentration, stock picks, cash allocation and returns. Union Budget 2027: Higher standard deduction, FD tax relief, NPS benefits among 7 income tax proposals taxpayers want. Budget 2027 expectations include a higher standard deduction, doubling the Section 123 limit to rupees 3 lakh, tax relief on FD interest, NPS benefits under the new regime, lower LTCG tax, joint taxation and a revised tax structure for high earners. Fixed deposit rates compared: Check latest FD interest rates of SBI, ICICI, PNB, Canara Bank and 7 others. Several banks revised their interest rates on fixed deposit (FD) in December 2026, providing higher returns to their depositors on many tenures. CM Kamal Yojana status check online before 1st instalment release date: Step-by-step guide to get rupees 10,000 from Yogi Government. UP CM Kamal Yojana's first rupees 10,000 instalment is targeted before December 25. Here's how women can check application status online, register through online and offline channels, understand eligibility and ensure their bank details are ready for DBT. Transferring money to spouse, parents or children to save tax? 8 income tax rules explained. Gifting money to parents, investing in your spouse's name or transferring assets to your children may seem like smart tax-saving strategies. Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch. Gold and silver prices may remain volatile next week as US inflation data, Federal Reserve signals, dollar movements and geopolitical tensions influence bullion markets. Thin holiday trading could amplify price swings ahead of Christmas. 'Money is changing hands, not leaving the banking system,' says Rituparna Banerjee. Once a few banks start increasing deposit rates, nobody can stay behind as they might lose market share. 8th Pay Commission: Will your salary rise 10 percent , 20 percent or 33 percent ? What Morgan Stanley and JP Morgan estimates mean. How much will central government employees gain from the 8th Pay Commission? Tenant skips rent payments since April 2023 over psychiatric illness: Why Calcutta HC rejected his plea. The Calcutta High Court has ruled that psychiatric illness cannot be grounds to extend statutory rent-deposit deadlines in an eviction case. A tenant who stopped paying rent from April 2023 lost his right to lead independent evidence, though the landlord must still prove the eviction case. Markets have been tough. Here's how to prepare your portfolio for what comes next. Instead of switching products in response to market movements, investors should review savings, asset allocation and financial goals to strengthen their portfolios. Can't repay your gold loan? 6 things you must know about bank auctions and your rights. A gold loan can provide quick cash during a financial emergency. Bank FD versus Post Office TD: Where will your rupees 5 lakh investment grow faster? Interest rate comparison. At present, a 5-year Post Office TD comes with an interest rate of 7.5 percent . On the other hand, a 5-year tax-saving FD in State Bank of India (SBI) offers an interest rate of 6.05 per cent. BEL retiree gets rupees 63 less than promised pension; consumer court orders SBI Life, BEL to pay 10 years' dues. The commission also ordered the companies to restore his monthly pension to rupees 1,864, from the rupees 1,801 he had been receiving, and pay rupees 5,000 towards litigation costs. Top 5 multi-cap mutual funds that outperformed the category and peers in 2026, with top returns exceeding 20 percent. There are 33 funds in this category, of which 26 have beaten the benchmark and 15 funds have outperformed the category average of 10.9 percent in 2026 so far. To shortlist the top funds, we have considered those with an AUM of over rupees 500 crore and a minimum three-year history. Your grandparents may have forgotten money in old bank FDs: How grandchildren and legal heirs can trace and claim it. Forgotten bank FDs and savings accounts belonging to deceased grandparents can still be claimed by eligible heirs. Here's how to trace unclaimed deposits through RBI's UDGAM portal, establish inheritance rights and recover the money. Insurance mis-selling: A game of cat and mouse. Irdai's proposed curbs on insurance payouts address a real problem, but sellers could shift to other products. The regulator must track these changes and respond quickly to prevent mis-selling."
     },
     {
       "title": "Science and technology",
-      "text": "Next, science and technology. 'Not just a tick-box approach': Cyber expert flags AI risks following Bank of Maharashtra cyber breach. The recent cyber breach involving Bank of Maharashtra, in which around rupees 92 crore was allegedly siphoned off, highlights the need for the Reserve Bank of India (RBI) to further strengthen cybersecurity guidelines for banks in view of emerging threats posed by artificial intelligence (AI), cybersecurity expert Dr Pavan Duggal said. In India, astrology apps have overtaken dating apps, with a boost from AI. Astrology app downloads in India grew more than 100 percent year over year between January and November, while dating app downloads fell 15 percent . AI disruption could turn Indian IT firms into global AI deployment partners: Report. Artificial intelligence (AI) could transform India's information technology (IT) services firms from businesses facing the threat of automation into partners helping companies worldwide adopt and integrate the technology, according to a report by the Goldman Sachs Global Institute. Sonos' original Ace headphones are a great buy at $120 off. The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source 'Dune' director says 'there's no AI in the film'. \"If it replaces human creativity, then there's a problem.\" Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared. Vivo V80 FE, Oppo Reno 16c and Nothing Phone 4a Pro compete around rupees 50,000 in India. Here's how the three smartphones compare on price, display, cameras, processors and battery capacity. The US is supercharging car dependency. This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. US Senate passes new chip export controls. The House could take up the bill on Monday. Vivo V80 FE versus Vivo V80 versus Vivo V70 FE: Which is better? Check price, camera, display, battery, other specifications. The V80 FE brings several upgrades over its predecessor, including a more powerful chipset and ZEISS-backed cameras. So, how does it compares to V70 FE and V80 in terms of price and specifications? OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics. OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually The underrated pleasures of an internet radio. For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman. Microsoft AI CEO Mustafa Suleyman stated that artificial intelligence (AI) will cause a \"massive displacement\" of jobs in the coming years and argued that higher taxes to redistribute wealth and fund some form of universal basic income represent the \"only answer\" to ease the resulting suffering. Timothée Chalamet closes SNL with a plea for AI guardrails. Timothée Chalamet ended his fourth stint hosting \"Saturday NIght Live\" with an F-bomb and a plea to the AI industry. TechCrunch Mobility: From a beer run to a driverless truck business. Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it. a16z's Martin Casado has been so successful in AI, he's building his own Westworld. Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home. Storm to cause 'problems with Christmas travel' in the US. BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US. Gen Z isn't waiting to fall sick; preventive care jumps 71 percent in a year, corporate doctor consults surge 2.5x: ekincare. Employees are no longer waiting to fall sick before using corporate health benefits, turning standalone checkups into entry points for ongoing primary care and lifestyle management. What drove 2026's extraordinary heat and storms? El Niño is only part of the answer. Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era. Fuel leak halts launch countdown for SpaceX's super-sized Starship. SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly Review: With Dune Part III, we have a sci-fi trilogy for the ages. The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc Measure the brain, don't judge the mind. While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision Wales' longest drought in 20 years comes to an end. Parts of the country were under drought status for a total of 148 days. Social status may influence immune system's response to infectious diseases: study. Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests that social status affects the immune response to infectious diseases as well, the researchers said"
+      "text": "Next, science and technology. Cyberattacks hit Europe: Portugal's biggest bank, Ikea, Fnac-Darty and Spain's traffic authority affected. A wave of cyberattacks has hit European businesses and public services, disrupting Portugal's largest bank, Spain's traffic authority and Luxembourg's land registry while exposing customer data at Ikea and Fnac Nvidia scandal propels Congress to crack down on chip exports. Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Microsoft CEO blasts AI labs for creating a cybersecurity crisis , then cashing in on it. In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making. Scientists found the missing nutrients bees need, boosting colonies up to 15-fold. Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition. Matter of trust: Meta's Muse AI agent tests India's consent and payment rules. Lawyers and policy experts question open-ended data access, two-factor authentication and liability as the WhatsApp assistant rolls out. Congress approves warrantless surveillance , but swears change is coming. After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory. Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel. These 3 common sleep habits may be quietly aging your brain. Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs for long-term brain health. Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards. With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 Less diligence, smaller stakes , how VC has changed in the last decade. VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune. One of the biggest ozone holes in nearly 50 years has formed over Antarctica. Antarctica's ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer's long-term recovery remains on track. The final images from NASA's Mars Odyssey orbiter include the crater Curiosity explored. After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including OpenAI is loosening restrictions on its models for cybersecurity pros. Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly. James Webb's mysterious Little Red Dots may not be what we thought. Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical composition of some of the universe's oldest stars. Samsung teases The First Look 2027 ahead of CES: Is an AI-powered TV in the new lineup? Here's what to expect. Samsung has released a teaser for its 2027 TV lineup ahead of The First Look 2027 event at CES, scheduled for January 4 in Las Vegas. The event is expected to feature a new AI-powered television alongside Samsung's next-generation display innovations. Anthropic debuts new models with controversial restrictions on AI research. On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than Slate Auto starts production of its low-cost analog EV pickup truck. Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles. Best gaming smartphones of 2026: iPhone 18 Pro Max, Samsung Galaxy S26 Ultra, POCO X8 Pro Max and more. Explore the best gaming smartphones of 2026, featuring the iPhone 18 Pro Max, Samsung Galaxy S26 Ultra, POCO X8 Pro Max and Xiaomi 17. Compare their processors, displays, cooling systems, battery capacities and prices in India to find the right phone for mobile gaming. The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas. With Christmas just days away, it's getting harder to find gifts on sale that'll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon's newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when Google blames 'editorial lapse' for deleted blog post on AI search and traffic declines. The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance. Lava Shark 3 5G launched with Unisoc T8200 chip, 6,000mAh battery and Android 16: Check price. Lava has launched the Shark 3 5G in India at rupees 13,999, featuring a 6,000mAh battery, 120Hz display, Unisoc T8200 processor and Vayu AI assistant. The smartphone runs Android 16 with Neo UI and offers IP64 protection, military-grade durability certification and 18W charging. Coinbase customers' identity verification data was exposed in a data breach. Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that Anthropic releases new Sonnet and Opus models with enhanced 3D skills. Pricing will remain the same for both models."
     },
     {
       "title": "Development and policy",
-      "text": "Now to development, infrastructure and government policy. India's Richest City Body Eyes Foreign Debt in Infrastructure Push. Growth amid uncertainty: A three-way test for India's economy in 2027. The Infrastructure Effect: The New Geography Of India's Commercial Real Estate. What links a biscuit from Kashi to India's foreign policy. Clue- It's all in the trade deals. Karnataka reviews preparations for Aero India 2027 to ensure seamless experience. The India-US Trade Is Not A 'Sell Out', Just Smart Statecraft: Here's Why It Works. PM Modi says political stability and policy predictability strengthened global confidence in India. FTAs could boost India's exports by $162 billion, support 90 million jobs: CII. 'World's 50 percent economy open to India': PM Modi touts trade pacts worth rupees 15 lakh crore at BJP meet. India's livestock economy surges 17.20 percent in two years, says govt."
+      "text": "Now to development, infrastructure and government policy. Stuck in the Tar Pit: The Cost of Paving India's Future. Beyond student recruitment: India Global Education Summit offers a window into India's knowledge economy. IIT Madras co-leads India-EU project to make hydrogen from waste. One order, many opportunities: India's highways could be safer, and greener. India's November infrastructure output rises 4.5 percent on-year, slowest pace in six months. Two Deals, Two Models: How India Is Learning to Fund Its Infrastructure. India Commissions 217 Compressed Biogas Plants Under GOBARdhan Scheme. Project on track, Railways moves step closer to Gangtok. India's core infrastructure sector growth rises 4.5 percent in November. QUICK TAKE EAM S Jaishankar on India's Foreign Policy: Seven Things to Know."
     },
     {
       "title": "Across India",
-      "text": "Turning to the big national stories. PM Surya Ghar: Why has the solar scheme been paused? Key reasons and FAQs. With one crore households reached, the Centre has halted fresh direct enrolments in PM Surya Ghar, but the scheme itself continues. Officials plan to archive dormant applications and free space for applicants; state submissions remain possible within existing Utility-Led Aggregation allocations. Consumers who miss vendor-choice or installation deadlines risk having applications archived. Those already registered must complete installations and submit required portal information by March 31, 2027. 'Incompetent' oppn 'unconcerned' with national interest govt's biggest hurdle: Amit Shah. Speaking to BJP leaders, Amit Shah presented Narendra Modi's tenure since 2014 as a period of development backed by stable government. He pointed to the party's strength in Bihar, West Bengal and Odisha, and attacked Rahul Gandhi over electoral losses. Shah also accused Congress of resisting reforms, praised the BJP's handling of coalition partners and expressed confidence about the party's prospects in several state elections. 21 injured in road accident near J-K's Sonamarg, tourists among victims. At least 21 people were injured after a vehicle veered off the road near Sonamarg on Sunday. Among those hurt were 20 tourists from Kerala and Tamil Nadu, along with the local driver. Police and residents helped rescue them at Shutkadi, and all were taken to SKIMS hospital in Srinagar. Rizwan Nazir, from Kerala, was critical; the others were stable. Chhattisgarh excise dept arrests over 18,000 between April-November. Chhattisgarh's excise department registered 19,008 cases and arrested 18,593 people in an eight-month enforcement drive. Officers seized liquor, narcotics and 149 vehicles, while 1,532 accused were jailed under non-bailable provisions. The operations included 93 kilograms of ganja and led to 25 narcotics-related jailings. Inspections at 717 outlets uncovered adulteration and overcharging, triggering staff action; an alleged syringe-related PET bottle issue remains under investigation, with no reported incident. Bhagavad Gita offers model for collective action, says RSS leader Hosabale. Addressing the RSS Congress, general secretary Dattatreya Hosabale called on Hindus worldwide to set aside divisions and work toward shared goals. Drawing on the Bhagavad Gita, he emphasized unity, determination and collective action, while urging an end to caste discrimination. Sessions explored occupations, languages, social cooperation and dharma in public life; Hosabale also linked family stability and prosperity to purposeful living. TB deaths fall 52 percent in India, but Staph-linked deaths jump 97 percent : Lancet study. India's tuberculosis deaths dropped 52 percent between 1990 and 2023, even as deaths from Staphylococcus aureus nearly doubled, while Group A Streptococcus deaths climbed 19 percent , from 253,000 to 302,000. Globally, 101 pathogens caused 18.3 million deaths in 2023, down from 20.5 million in 1990. Researchers noted ageing and antimicrobial resistance as possible influences, and called for stronger vaccine, antibiotic and surveillance investment. India's Bermuda Triangle: The WWII air route where hundreds of aircraft vanished. SAD-BJP vow rupees 10 lakh loan to help addicts, 10-yr no-bail for peddlers: Harsimrat Kaur Badal. Harsimrat Kaur Badal said a future SAD-BJP government would lend drug addicts rupees 10 lakh to start businesses. Its rehabilitation plan would include de-addiction medicine and skills training paid for by the government. Badal proposed ten-year bail restrictions for traffickers, property seizures, and a police task force to investigate mothers' complaints. She said health and education would be priorities, and promised action against drug and gang activity in Punjab. 'We must remain in control': Mohan Bhagwat flags AI risks, calls for responsible use. Surat warehouse fire: PM 'distressed' over loss of 9 lives; announces rupees 2 lakh ex-gratia for kin of deceased. Parliament Winter Session: TMC seeks discussion on Bengal coal mine tragedy, EVM fires and SIR. Centre adds five rare diseases to national policy, extends financial aid. Chhattisgarh tribal protest: 15-point charter seeks 32 percent reservation, protection of land rights and tribal identity. Punjab Police Bust Terror Modules, Arrest 25 Operatives In 50-Day Crackdown. Punjab Police have also stepped up efforts to return absconding suspects to India. At BJP National Executive, Focus On Winning Formula For Next Year's Polls. PM Modi addressed the two-day National Executive meeting. 'Honest Engine' versus 'Tiger Zinda Hai': How Punjab Poll Battle Is Heating Up. Chief Minister Bhagwant Mann projected himself as the face of honesty and clean governance, describing the AAP government's leadership as an \"honest engine\". PM Modi's 'Biscuits From Varanasi' Example On What Trade Deals Can Do For India. PM Modi with European leaders after the signing of the India"
+      "text": "Turning to the big national stories. 'Surest indicator of insecurity': Congress MP Manish Tewari slams Centre for banning foreigners from anti-government protests. PM talks of 'twin miracles', takes a jibe at 'naraz fufas'. At the opening of Parliament's winter session, PM Modi urged MPs to debate women's reservation and recent trade agreements with the United States, European Union and Canada. He said the deals could boost commerce and jobs as India's economy grew by about eight per cent. He also called for decisions on the reservation law, amid opposition protests and warnings that disruptions may persist. Mehbooba invites Geelani's granddaughter to join PDP. Congress: Yet to decide on offer to discuss SIR in Lok Sabha, 'tribal unrest' in Rajya Sabha. EAM: India engaged with partners on own terms, no dilution of autonomy. After blocking queries for 3 years, govt discloses rupees 1,275 cr new Parliament cost. The completed Parliament building cost rupees 1,275 crore, representing a 31 percent increase over its original 2020 estimate. The ministry disclosed the final expenditure in Rajya Sabha, alongside a revised sanctioned cost of rupees 1,284 crore. Earlier reporting had attributed the increase to additional works, construction changes, and compliance with Supreme Court directions. The government cited higher taxes, material prices, labour wages, security provisions and earthquake-related design changes in February 2025. 'Dear jilted sister': Kirti Azad's indirect dig at Mahua Moitra amid 'gaddar' row. Azad criticized Moitra on X after supporting the Centre's delimitation Bills, defying the TMC's directive. He accused Moitra of neglecting constituency development and working from Dubai, citing her 2023 expulsion. Azad cited a letter to Bengal chief minister Suvendu Adhikari seeking development of Garh Jungle. Moitra had earlier called Azad a traitor, alleging he changed seats to avoid sitting beside her. 'We are prepared': Chirag Paswan says LJP ready to contest all 403 seats in UP. Chirag Paswan said his party would contest all 403 Uttar Pradesh seats if alliance talks failed. He also said the party would identify 200 candidates by year-end for elections in three states. These contests include Uttar Pradesh, Punjab, and Manipur, while seat-sharing details with alliance partners would be announced later. Paswan criticized Priyanka Gandhi Vadra over her campaign slogan and her party's position on women's reservation. Opposition protests over tribal rights on 1st day of session, 3 bills tabled amid din. Chillai Kalan brings snow and shivers to Kashmir, Ladakh. 'Baseless allegations': India rejects claims of intelligence role in Reko Diq attack, reminds Pakistan of terror links. Shiv Sena warns Kunal Kamra ahead of Mumbai shows; comedian questions Mumbai Police. Centre bars foreigners, OCI cardholders from protests under sweeping new immigration rules. India-linked letter at heart of Maldives' Chagos claim and why US is watching closely. 'Nature to taunt': Mallikarjun Kharge hits back at PM Modi over 'naraz fufa' jibe. Tamil Nadu Public Service Commission Group 1 Result 2026 Out: Check Steps To Access, Main Exam Date. The preliminary examination was conducted on September 27, 2026. 69 Medical Students Suspended For Ragging Juniors In UP. All the guilty students have been suspended from the hostel and academic classes, the principal said."
     },
     {
       "title": "Around the world",
-      "text": "And finally, here is what is happening around the world. Serbia seeks international help to investigate factory explosion. Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies. Vance calls out hecklers as he's booed at conservative conference. The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war. Australia's Home Affairs department hit in latest wave of cyber-attacks. A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks. First Lady Melania Trump calls Republican's Epstein allegations 'lies'. Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\". Romania accuses Russia of attacking three cargo ships in Nato country's waters. Concern has been growing across Europe over Russian moves against countries backing Ukraine. Hezbollah supporters protest in Beirut amid stand-off with Lebanese government. More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source. Watch: Why thousands of protesters have taken to streets of Tel Aviv. Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot. His stunning exam results sparked suspicions of AI cheating - then he was found dead. Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures. Hiking boom draws more Kenyans to the mountains despite safety concerns. As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising. This family share a home with young offenders - and say it's tougher than regular prison. Can some young men be stopped from reoffending if they experience family life rather than prison life? US Senate passes chip export controls amid Nvidia scandal. The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips. US Senate confirms more than 100 Trump nominees before GOP loses majority. Republican-majority Senate races to fill positions before Democrats take control of Congress in January. Hezbollah chief Naim Qassem says 10,000 killed by Israel. Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years."
+      "text": "And finally, here is what is happening around the world. Two polar bears killed in Iceland after rare sighting in country. The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said. Drug-carrying drones leave India's Punjab gripped by fear and addiction. As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose. European investigators to help Serbia establish cause of deadly explosion. A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe. Four Seasons singer Frankie Valli dies aged 92. The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You. Ukraine says strikes on Putin's Crimean Bridge halted rail traffic. Services across the bridge have been suspended as officials inspect the structure for damage. Aliens and Terminator actor Lance Henriksen dies at 86. The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977. 'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge. The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism. One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027. The \"big three\" of Japanese comics and animation lead announcements at the fan convention. Twelve killed after lorry hits bus on highway in UAE's Sharjah. It is the third road accident resulting in multiple casualties in the UAE in six weeks. Tens of thousands of Hezbollah supporters stage mass protest in central Beirut. The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades. Equatorial Guinea president's son freed after repaying money for plane sale. Several members of President Mbasogo's family have faced embezzlement trials in recent years. China detains 60 people in diseased pork scandal. Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found. UK warns Saudi Arabia that diplomats must obey law after report two fled country. The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London. Thai police launch trafficking probe as 240 foreigners found on islands. The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say. Burundi dismisses rebel claims over drone attacks in eastern DR Congo. Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi."
     },
     {
       "title": "Sign-off",
