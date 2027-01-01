@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-31",
-  "dateline": "Thursday, December 31",
+  "date": "2027-01-01",
+  "dateline": "Friday, January 1",
   "title": "Grace Bath World — Morning Brief",
-  "audio": "episodes/2026-12-31.mp3",
-  "duration_sec": 2847.5,
-  "est_minutes": 47.7,
-  "word_count": 5991,
-  "generated_utc": "2026-12-31T03:44:54Z",
+  "audio": "episodes/2027-01-01.mp3",
+  "duration_sec": 2848.0,
+  "est_minutes": 46.7,
+  "word_count": 5883,
+  "generated_utc": "2027-01-01T03:49:18Z",
   "chapters": [
     {
       "title": "Opening",
@@ -14,39 +14,39 @@
     },
     {
       "title": "Top headlines",
-      "start": 22.7
+      "start": 22.3
     },
     {
       "title": "Bhopal and Madhya Pradesh",
-      "start": 379.8
+      "start": 382.5
     },
     {
       "title": "Business and markets",
-      "start": 602.3
+      "start": 573.6
     },
     {
       "title": "Money, tax and personal finance",
-      "start": 1182.7
+      "start": 1133.4
     },
     {
       "title": "Science and technology",
-      "start": 1874.3
+      "start": 1796.0
     },
     {
       "title": "Development and policy",
-      "start": 2476.0
+      "start": 2320.0
     },
     {
       "title": "Across India",
-      "start": 2551.1
+      "start": 2397.0
     },
     {
       "title": "Around the world",
-      "start": 2710.2
+      "start": 2604.0
     },
     {
       "title": "Sign-off",
-      "start": 2842.3
+      "start": 2842.8
     }
   ],
   "sections": [
@@ -54,51 +54,51 @@
       "title": "Top headlines",
       "items": [
         {
-          "title": "'Hit by dumbbells': Roommate confesses to murdering JNU student over mental harassment",
+          "title": "Avalanche buries J and K village along LoC, 31 bodies recovered, 25 still missing",
           "source": "Times of India"
         },
         {
-          "title": "UP seat-sharing deal: SP scales up its offer from 26 to 45 seats, Congress not amused",
+          "title": "JNU student murder: How 'female friend' came between 'best friends'",
           "source": "Times of India"
         },
         {
-          "title": "Robbed? How Sivanandan's World Blitz C'ship dream derailed after arbiter's error",
+          "title": "New USCIS rules clarify when US can share citizen and Green Card data locally",
           "source": "Times of India"
         },
         {
-          "title": "US passes 'Death Bets Act', bans betting on war and deaths, says Senator Adam Schiff",
+          "title": "75+ Happy New Year messages, greetings, wishes and quotes for 2027",
           "source": "Times of India"
         },
         {
-          "title": "Video call, wedding preps, then bloodbath: How horror unfolded inside Ahmedabad home",
+          "title": "ITAT Mumbai grants tax relief over rupees 74.75 lakh Nashik land rights deal",
           "source": "Times of India"
         },
         {
-          "title": "Rhode Island buyers lose $1.4 million property deal over neighbour's trees",
+          "title": "Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz",
           "source": "Times of India"
         },
         {
-          "title": "Microsoft's 60,000 buyouts and IBM's relocate ultimatum: What exiting tech staff get",
+          "title": "Oil prices jump as Trump weighs fresh strikes against Iran; Brent crude soars 7 percent to $90",
           "source": "Times of India"
         },
         {
-          "title": "New Zealand players' secret exchange after MCG Test? Viral video",
+          "title": "ICICI Bank app down: What the 'DDOS Attack Detected' error means, and what to do now",
           "source": "Times of India"
         },
         {
-          "title": "Delimitation commission: CEC Gyanesh Kumar to be member, retired SC judge to head",
+          "title": "PM Modi rings in 2027 with new year wishes, shares Rigvedic verse on wisdom and resolve",
           "source": "Times of India"
         },
         {
-          "title": "Australian woman agrees to alter cat enclosure after neighbour's council complaint",
+          "title": "Why some people struggle to throw away leftover food kept in the fridge",
           "source": "Times of India"
         },
         {
-          "title": "Why giving children phones during tantrums may affect emotional regulation",
+          "title": "'Neighbour wants puppet govt': Maldives President Muizzu jabs India",
           "source": "Times of India"
         },
         {
-          "title": "China's next naval leap: Sixth-gen fighter jets for aircraft carriers, report reveals",
+          "title": "Ohio couple lose 60-foot driveway dispute after court cites 1964 map",
           "source": "Times of India"
         }
       ]
@@ -107,83 +107,83 @@
       "title": "Bhopal and Madhya Pradesh",
       "items": [
         {
-          "title": "MP Introduces Home Examination Facility For Class 9 And 11 Students With Severe Disabilities In Landmark Inclusive Education Initiative",
+          "title": "MP Guest Teacher From Singrauli Dies After Falling Ill During Statewide Protest In Bhopal",
           "source": "Free Press Journal"
         },
         {
-          "title": "MP Guest Teachers Face Replacement Amid Ongoing Protest In Bhopal As Education Department Forms Committee To Address Demands",
+          "title": "Bhopal Observation Home Escape: Three Juveniles Apprehended From Jhansi Hotel, Four Still At Large",
           "source": "Free Press Journal"
         },
         {
-          "title": "MP Weather Update Bhopal's Day Temperature Plunges 8.2°C In Two Days, Damoh Coldest At 17°C, Fog Alert Across Several Districts",
+          "title": "Madhya Pradesh Government Promotes 18 IAS Officers to Super Time Scale",
+          "source": "Local"
+        },
+        {
+          "title": "Madhya Pradesh plans new cancer care equipment and robotic surgery for 2027",
+          "source": "Local"
+        },
+        {
+          "title": "Bhopals rupees 214-Crore Hanging Bridge Has No Entry or Exit Approach Roads",
+          "source": "Local"
+        },
+        {
+          "title": "MPW versus BengaW: Madhya Pradesh Women versus Bengal Women, Quarter-Final, 5 Jan 2027 – Stats Senior Women's One-Day Trophy Elite 2026/27 Match Centre",
+          "source": "Local"
+        },
+        {
+          "title": "Bhopal tourism venues plan live music and fireworks for New Year celebrations",
+          "source": "Local"
+        },
+        {
+          "title": "Police bring three Bhopal observation-home escapees back from Jhansi",
+          "source": "Local"
+        },
+        {
+          "title": "'Love Jihad' allegations after Bhopal crash: SIT examines WhatsApp chats, hostel CCTV, financial links of 7 occupants",
+          "source": "Local"
+        },
+        {
+          "title": "Temperatures dip below 10°C in 10 MP cities: Bhopal sees severe winter for third consecutive year, cold wav",
+          "source": "Local"
+        },
+        {
+          "title": "Irregularities alleged in audit tender for VB-G Ram G scheme: Questions raised over rupees 10,000-crore project; ",
+          "source": "Local"
+        },
+        {
+          "title": "Madhya Pradesh: Three IPS Officers Transferred",
+          "source": "Local"
+        },
+        {
+          "title": "Bhopal to witness Indian Army's valour: Bunkers and tank operations spread across 100 acres; 2.8-km parade ",
+          "source": "Local"
+        },
+        {
+          "title": "Indore Doctors Launch 'Safed Coat' WhatsApp Platform Offering Free Medical Guidance; Around 1,000 People Join",
           "source": "Free Press Journal"
         },
         {
-          "title": "Bhopal Army Day Parade 2027 Online Seat Bookings To Open From January 1, CM Mohan Yadav Likely To Launch Dedicated App",
+          "title": "Madhya Pradesh Government Promotes Two Senior IAS Officers as Principal Secretaries",
+          "source": "Local"
+        },
+        {
+          "title": "From Bhopal classrooms to Delimitation Commission: Justice SC Sharma's MP connection",
+          "source": "Local"
+        },
+        {
+          "title": "India beat China 3-1 to win Women's Asian Champions Trophy: Salima Tete-led hockey team clinches hat-trick ",
+          "source": "Local"
+        },
+        {
+          "title": "Vendors, walkers and riders fight for space on roads, footpaths in Bhopal",
+          "source": "Local"
+        },
+        {
+          "title": "Heart Attack Emergencies Double Amid Cold Spell In Indore; Cold-Related Ailments Triple At MY Hospital",
           "source": "Free Press Journal"
         },
         {
-          "title": "Bhopal's daytime high falls 8.2°C in two days as cold and fog set in",
-          "source": "Local"
-        },
-        {
-          "title": "Indore Year Ender 2026 From Deadly Accidents And Shocking Crimes To Political Clashes, A Year Of Tragedies That Shook The City",
-          "source": "Free Press Journal"
-        },
-        {
-          "title": "BIS and Madhya Pradesh Department of Animal Husbandry and Dairy Organize Stakeholders' Meet on Quality Control Orders for Cattle Feed and Feed Ingredients",
-          "source": "Local"
-        },
-        {
-          "title": "Bhopal police register case over allegations of concealed identity",
-          "source": "Local"
-        },
-        {
-          "title": "Bhopal Metro pillars in Karond Mandi to be rebuilt after alignment flaw",
-          "source": "Local"
-        },
-        {
-          "title": "Bhopal footballer Lavanya Shukla selected for Delhi club in Indian Women's League",
-          "source": "Local"
-        },
-        {
-          "title": "Police probe alleged fake-officer robbery linked to Bhopal crash victim",
-          "source": "Local"
-        },
-        {
-          "title": "Pankaj Tripathi joins audience at Bharat Bhavan as theatre festival ends",
-          "source": "Local"
-        },
-        {
-          "title": "Bhopal crash inquiry examines alleged loan and job fraud claims",
-          "source": "Local"
-        },
-        {
-          "title": "HM Shah sets December 31, 2029 deadline to make Madhya Pradesh drug-free",
-          "source": "Local"
-        },
-        {
-          "title": "Roads dug up today, extra sewerage charges tomorrow in Bhopal: Shahpura residents face double whammy",
-          "source": "Local"
-        },
-        {
-          "title": "Bhopal AQI surges to 258 as air quality slips from moderate to very poor in 3 days",
-          "source": "Local"
-        },
-        {
-          "title": "Madhya Pradesh consumer commission rejects couple's appeal over childbirth complications",
-          "source": "Local"
-        },
-        {
-          "title": "Yezdi Roadster price in Bhopal - December 2026 on road price of Roadster in Bhopal",
-          "source": "Local"
-        },
-        {
-          "title": "Indore Municipal Corporation Appointment Fraud Case Lokayukta Books Two Additional Commissioners, Four Others Over Alleged Fake Identity And Illegal Recruitment",
-          "source": "Free Press Journal"
-        },
-        {
-          "title": "A coal worker found just rupees 254 in his PF account despite nearly rupees 90,000 being deducted from his wages",
+          "title": "Every corner of Ujjain to be revamped for Simhastha: MP set for a transformation in 2027; new medical colle",
           "source": "Local"
         }
       ]
@@ -192,124 +192,116 @@
       "title": "Business and markets",
       "items": [
         {
-          "title": "Dividend stocks today: IRCON, RVNL record date; check amount per share, history, yield, payment date",
+          "title": "Dividend, buyback record date today, 1st January 2027: IRCTC, Kama Holdings; check details, history",
           "source": "Livemint Markets"
         },
         {
-          "title": "US markets today: Nvidia, AMD, Broadcom shares under pressure! What's dragging AI stocks lower as Nasdaq slides?",
+          "title": "Gold heads for worst annual loss since 2013 as rate hike fears weigh",
+          "source": "Business Standard"
+        },
+        {
+          "title": "China's new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? Full list",
           "source": "Livemint Markets"
         },
         {
-          "title": "Stock to buy today for intraday: Religare Broking picks Meesho; check target price, stop loss",
+          "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+          "source": "Business Standard"
+        },
+        {
+          "title": "US markets today: Why did Nasdaq, Dow Jones and S and P 500 end 2026 in red? 3 key factors behind Wall Street's sell-off",
           "source": "Livemint Markets"
         },
         {
-          "title": "The sectors that stood out in a turbulent year for the Nifty",
+          "title": "Stock Market LIVE: GIFT Nifty drops 100 pts; Brent tops $90 as Trump weighs new attack on Iran",
+          "source": "Business Standard"
+        },
+        {
+          "title": "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct",
           "source": "Livemint Markets"
         },
         {
-          "title": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
+          "title": "Nifty50: Analysts flag a cautious start to New Year 2027 as Brent soars",
+          "source": "Business Standard"
+        },
+        {
+          "title": "Indian shares to open lower as Mideast worries push oil above $90",
           "source": "Livemint Markets"
         },
         {
-          "title": "US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off?",
+          "title": "Stocks to watch: Cupid, Lupin, Adani Energy, NCC, L and T, HDFC Life, Axis Bank",
+          "source": "Business Standard"
+        },
+        {
+          "title": "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses?",
           "source": "Livemint Markets"
         },
         {
-          "title": "Patanjali Foods shares: rupees 7,459 crore market cap wiped out as stock crashes 23 percent in one day Buyback board meeting date",
+          "title": "BSE, RBL: Motilal Oswal Wealth Management shares 6 fundamental stock ideas",
+          "source": "Business Standard"
+        },
+        {
+          "title": "Central banks sensitive to gold prices, but 2027 buying may beat 10-year average: WGC's Kavita Chacko",
           "source": "Livemint Markets"
         },
         {
-          "title": "Small-caps beat gold and bonds, but large-caps may lead in 2027",
+          "title": "Markets in 2027: How to position portfolio in January? Experts guide",
+          "source": "Business Standard"
+        },
+        {
+          "title": "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday, Jan 1 Full list here",
           "source": "Livemint Markets"
         },
         {
-          "title": "Modi asks ministries to tap FTA opportunities",
+          "title": "Sebi notifies tighter tenure norms for exchange MDs, interest directors",
+          "source": "Business Standard"
+        },
+        {
+          "title": "RBI tightens norms to curb digital fraud",
           "source": "Economic Times"
         },
         {
-          "title": "Market set to snap 10-year winning streak in 2026",
+          "title": "Stock market outlook today, Jan 1: Sensex, Nifty prediction-DJIA, S and P, NASDAQ, GIFT Nifty cues",
           "source": "Livemint Markets"
         },
         {
-          "title": "Trump keeps Chinese wheels off American roads",
+          "title": "Chang Chung Ling moves SAT against Sebi's rupees 20 lakh penalty in Adani case",
+          "source": "Business Standard"
+        },
+        {
+          "title": "Fresh Hormuz attack leaves 2 Indians missing",
           "source": "Economic Times"
         },
         {
-          "title": "Top stocks to watch today: Yes Bank, BHEL, Adani Group, IRFC shares in focus on Thursday, Dec 31 Full list here",
+          "title": "Raja Venkatraman recommends three stocks for 1 January",
           "source": "Livemint Markets"
         },
         {
-          "title": "India watches closely; radicals threaten B'desh ties",
+          "title": "Market outlook 2027: Can cheaper oil, easing yields revive Indian equities?",
+          "source": "Business Standard"
+        },
+        {
+          "title": "What's open on New Year's Eve and New Year's Day",
           "source": "Economic Times"
         },
         {
-          "title": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
+          "title": "Stock recommendations for 1 January from MarketSmith India",
           "source": "Livemint Markets"
         },
         {
-          "title": "Who is Justice Satish Sharma, Delim Comm head",
+          "title": "2026: The rise and fall of Nifty 50 amid oil shocks and geopolitical risks",
+          "source": "Business Standard"
+        },
+        {
+          "title": "What's open across the US on New Year's Day 2027?",
           "source": "Economic Times"
         },
         {
-          "title": "Where Will Tata Power stock be in the next five years?",
+          "title": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
           "source": "Livemint Markets"
         },
         {
-          "title": "CM Kamal Yojana 2026: how to check status online",
-          "source": "Economic Times"
-        },
-        {
-          "title": "Reliance and Adani led wealth creation in 2026. Who will top the charts in 2027?",
-          "source": "Livemint Markets"
-        },
-        {
-          "title": "Weather Today, Dec 31: Fog, cold wave, snowfall alert",
-          "source": "Economic Times"
-        },
-        {
-          "title": "Trump mulling new attacks on Iran: Reports",
-          "source": "Economic Times"
-        },
-        {
-          "title": "Here are the market surprises investment advisors are bracing for in 2027",
-          "source": "Livemint Markets"
-        },
-        {
-          "title": "Foreign asset declaration deadline ext to Jan 31",
-          "source": "Economic Times"
-        },
-        {
-          "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
-          "source": "Livemint Markets"
-        },
-        {
-          "title": "Israel's new PM yet to get official home from Bibi",
-          "source": "Economic Times"
-        },
-        {
-          "title": "UN enters 2027 in uncharted waters",
-          "source": "Economic Times"
-        },
-        {
-          "title": "Large-caps may offer better value than small-caps going into 2027",
-          "source": "Livemint Markets"
-        },
-        {
-          "title": "EAM may visit Jordan, Palestine, Israel in Jan",
-          "source": "Economic Times"
-        },
-        {
-          "title": "After losing out to Taiwan and South Korea, can Indian equities reclaim global investor interest in 2027?",
-          "source": "Livemint Markets"
-        },
-        {
-          "title": "SA-W clinch T20I series 2-1 to beat India",
-          "source": "Economic Times"
-        },
-        {
-          "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
-          "source": "Livemint Markets"
+          "title": "Volume shocker: Motherson Sumi Wiring stock tanks 10 percent ; nears 52-week low",
+          "source": "Business Standard"
         }
       ]
     },
@@ -317,115 +309,111 @@
       "title": "Money, tax and personal finance",
       "items": [
         {
-          "title": "Gold rate today Tanishq versus Malabar versus Kalyan versus Joyalukkas December 31, New Year's Eve; check 22K gold cost in your city",
+          "title": "Paid your last EMI? 7 important steps borrowers must follow to ensure their loan is officially closed in January 2027",
           "source": "Livemint Money"
         },
         {
-          "title": "Roast your 2026 finances: 8 warning signs your money management needs a reality check",
+          "title": "New Year bank holiday, January 1, 2027: Are banks open or closed today on New Year's Day?",
           "source": "ET Wealth"
         },
         {
-          "title": "India's household debt climbs to 45.9 percent of GDP; RBI warns of multiple loans and pressure on borrowers' repayment capacity",
+          "title": "Where to invest in 2027: Check stock market outlook this year for your short-term and long-term goals",
           "source": "Livemint Money"
         },
         {
-          "title": "Are SBI, HDFC and ICICI banks open or closed today on New Year's Eve, 31 December? Check January 2027 bank holiday list",
+          "title": "New Year gold rates: Tanishq versus Malabar versus Kalyan versus Joyalukkas; check 22k gold prices in your city on 1 January 2027",
           "source": "Livemint Money"
         },
         {
-          "title": "EPF balance in 2026: 5 things salaried employees should verify before the New Year 2027",
+          "title": "KVP interest rate January-March 2027: 7.5 percent return retained; check when your investment will double and maturity period",
           "source": "Livemint Money"
         },
         {
-          "title": "Why Indians now buy their first home at 40, not 36: How prices, inflation and later marriages changed the timeline",
+          "title": "7 money habits financially successful people build in their 20s and 30s",
           "source": "ET Wealth"
         },
         {
-          "title": "Taking a gold loan? 5 things to check before pledging family jewellery, from loan interest rates to repayment rules",
+          "title": "Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list",
           "source": "Livemint Money"
         },
         {
-          "title": "Have a gold loan? 8 new RBI rules on valuation, loan limits and repayment you should know",
+          "title": "Gold loan versus personal loan in 2026: Which saved you more money on a rupees 1 lakh loan?",
           "source": "ET Wealth"
         },
         {
-          "title": "Travelling to South Korea? These 3 credit cards can save you from submitting ITR for visa from January 4",
+          "title": "Paytm Payments Bank's Atal Pension Yojana registration cancelled: What existing subscribers should know",
           "source": "Livemint Money"
         },
         {
-          "title": "Why banks can still seek probate of a will?",
-          "source": "Livemint Money"
-        },
-        {
-          "title": "Bank cyber fraud wipes out your balance? Who is liable and can you get your money back?",
+          "title": "Start 2027 right: 5 SIP and investing resolutions you should make now",
           "source": "ET Wealth"
         },
         {
-          "title": "MMAPSP Yojana Himachal Pradesh: CM transfers rupees 6.66L to 222 women; what is rupees 1500 monthly scheme aid? Check eligibility",
+          "title": "Short-term capital gains tax: Can you claim a rupees 25,000 Section 87A rebate? What the latest ITAT ruling says",
           "source": "Livemint Money"
         },
         {
-          "title": "Gold, silver prices crash in 2026: What drove the sharp correction and should investors buy these metals in 2027?",
+          "title": "BSNL pensioners seek 15 percent fitment benefit under 3rd PRC: What is the demand and when could pension revision take effect?",
           "source": "Livemint Money"
         },
         {
-          "title": "New money rules from January 1: Banking rules, fraud compensation, credit card charges and more",
+          "title": "Is AI coming for your job? These 5 occupations face the biggest automation risk; 3 skills could protect your career",
           "source": "ET Wealth"
         },
         {
-          "title": "From salary slips to capital gains: Tax mistakes salaried investors should avoid",
+          "title": "Bank of India cheque book alert: Check if your old cheques will stop working from January 1",
           "source": "Livemint Money"
         },
         {
-          "title": "Income tax changes in 2026: 5 major updates taxpayers should know",
+          "title": "8th Pay Commission in 2027: What central government employees and pensioners can expect on salary, pension and arrears",
+          "source": "Livemint Money"
+        },
+        {
+          "title": "EPFO 3.0 rollout: Can you withdraw PF money through UPI and ATMs from early 2027? What to expect",
           "source": "ET Wealth"
         },
         {
-          "title": "Baini Bhuli Yojana Uttarakhand 1st instalment: rupees 10,000 disbursed; How to check status online for money transfer",
+          "title": "RBI Financial Stability Report flags inflation risks: Will interest rates rise further in 2027? Expert weighs in",
           "source": "Livemint Money"
         },
         {
-          "title": "Income tax alert! Government decides to extend last date for filing declarations under FAST-DS 2026 - check new deadline",
+          "title": "Mutual funds in 2026: Small-caps lead returns, large-caps stage a comeback and SIFs emerge",
+          "source": "ET Wealth"
+        },
+        {
+          "title": "ICICI Bank digital services down: How to process transactions amid outage? Check precautions, alternate ways to pay",
           "source": "Livemint Money"
         },
         {
-          "title": "Matrimony firm fails to provide promised matches for client's son, consumer commission orders rupees 65,000 payout - Case",
+          "title": "8th Pay Commission: Will Budget 2027 announce salary and pension hikes for central govt employees? What we know so far",
           "source": "Livemint Money"
         },
         {
-          "title": "PPF versus NSC versus SCSS interest rates in 2027: Could PPF investors get higher returns from January? Here's what to know",
+          "title": "PPF, SCSS, NSC rates unchanged for January-March 2027: Check what savers will earn now",
           "source": "Livemint Money"
         },
         {
-          "title": "94 percent of active large-cap funds beat the benchmark in 2026: Should you choose them over index funds in 2027? Expert views",
+          "title": "Hyderabad consumer panel orders Kia India, dealer to pay rupees 1.1 lakh over recurring Carens DPF trouble",
           "source": "Livemint Money"
         },
         {
-          "title": "Planning to buy a house in 2027? Check these 5 home loan factors, including down payment, EMI and interest rates",
+          "title": "GST annual return deadline today: Will government extend GSTR-9, GSTR-9C filing date? What businesses should know",
           "source": "Livemint Money"
         },
         {
-          "title": "Still paying for Aadhaar Updates? One free update window shuts tomorrow, 31 Dec: Are you missing these 3 key deadlines?",
+          "title": "8th Pay Commission 2027: From rupees 69,000 basic pay to pension hikes, 5 things employees await",
           "source": "Livemint Money"
         },
         {
-          "title": "Best performing mutual funds in India in last 1 year, all top 5 schemes from healthcare sector check returns in 2026",
+          "title": "New Year 2027 road trips: 5 mistakes that could get your car insurance claim rejected, leaving you with repair bills",
           "source": "Livemint Money"
         },
         {
-          "title": "Traffic e-challan pending? Maharashtra, Kerala offer up to 50 percent off till January 31, 2027; Check if you qualify now",
+          "title": "Bima Sugam car, bike insurance renewal: How to compare premiums from 10 general insurers online before you pay",
           "source": "Livemint Money"
         },
         {
-          "title": "Maiya Samman Yojana: rupees 2,500 payment update, which Jharkhand districts have received the money and how to check status",
-          "source": "Livemint Money"
-        },
-        {
-          "title": "Telangana keeps EVs 100 percent tax-free till Dec 2027 after 2.33 lakh vehicles enjoyed waiver costing rupees 2,577 crore",
-          "source": "Livemint Money"
-        },
-        {
-          "title": "SEBI's big mutual fund changes in 2026: New rules on costs, schemes and investor protection; what could change in 2027?",
+          "title": "ITR filing deadline today: December 31 is the last day to file belated returns for AY26-27. What happens if you miss it?",
           "source": "Livemint Money"
         }
       ]
@@ -434,108 +422,108 @@
       "title": "Science and technology",
       "items": [
         {
-          "title": "US urges faster shift to quantum-safe encryption after AI advances raise security concerns",
-          "source": "Livemint Tech"
-        },
-        {
-          "title": "The EPA won't pull the plug on its online archive just yet",
+          "title": "What made California storms bad enough to postpone the Rose Parade",
           "source": "The Verge"
         },
         {
-          "title": "Is Kalshi stacked against the little guy?",
+          "title": "The government squeezes in one more startup stake before 2027",
           "source": "TechCrunch"
         },
         {
-          "title": "Do New Year's resolutions really work? Scientists have a surprising answer",
+          "title": "Rail Parcel App: How to book online as Indian Railways rolls out door-to-door service in 8 cities from Jan 15 Features",
+          "source": "Livemint Tech"
+        },
+        {
+          "title": "2026: a year in art on The Verge",
+          "source": "The Verge"
+        },
+        {
+          "title": "AI is coming up with math that even experts find strange",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Dutch banks face big increase in cyber incidents, central bank says",
+          "source": "Livemint Tech"
+        },
+        {
+          "title": "2026's biggest power play",
+          "source": "The Verge"
+        },
+        {
+          "title": "The AI graveyard: a running list of projects and startups that didn't make it",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
           "source": "ScienceDaily"
         },
         {
-          "title": "Apple reportedly approves Samsung's next-gen OLED technology for iPhone 20 Pro: What's new in M17 display?",
+          "title": "Cyberattack scare in Italy: Brunello Cucinelli investigates data theft, CSE suspends digital services over holiday",
           "source": "Livemint Tech"
         },
         {
-          "title": "Trump signs ban on prediction market gambling involving war and death",
+          "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
           "source": "The Verge"
         },
         {
-          "title": "The worst hacks, breaches, and cyberattacks of 2026",
+          "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
           "source": "TechCrunch"
         },
         {
-          "title": "Google cyberattack: Gemini 4 Hydrogen, Gemini 4 Carbon AI code stolen in hack; why are experts alarmed?",
+          "title": "Lenskart's Japanese Honeycomb Lens technology explained: How the rupees 5,000 anti-glare lenses work",
           "source": "Livemint Tech"
         },
         {
-          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-          "source": "The Verge"
-        },
-        {
-          "title": "Geothermal promises to start reshaping the grid in 2027",
+          "title": "The next wave of fusion power startups promises to do it cheaper and faster",
           "source": "TechCrunch"
         },
         {
-          "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson's",
+          "title": "AI to reshape Indias tech, GCC landscape in 2027 as focus shifts from experimentation to business outcomes: Industry leaders",
+          "source": "Livemint Tech"
+        },
+        {
+          "title": "Nearly 190 new unicorns were minted in 2026 , here they are",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Samsung Galaxy S27 series launch date leaked; S27 Pro, S27 Ultra and two more models expected",
+          "source": "Livemint Tech"
+        },
+        {
+          "title": "Xiaomi 18 Pro may be the first non-Pixel phone with Google AI summaries",
+          "source": "Livemint Tech"
+        },
+        {
+          "title": "India favours platform-led child safety over blanket social media ban; proposes algorithm transparency, tighter safeguards",
+          "source": "Livemint Tech"
+        },
+        {
+          "title": "Asian financial firms sacrifice speed, efficiency as cyber threats mount",
+          "source": "Livemint Tech"
+        },
+        {
+          "title": "AI competition in 2027 to hinge on cybersecurity, intellectual property and computing access: Debjani Ghosh",
+          "source": "Livemint Tech"
+        },
+        {
+          "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
           "source": "ScienceDaily"
         },
         {
-          "title": "iPhone 18 Pro, foldable iPhone Duo get massive price cuts at Vijay Sales Apple Days sale: Check bank offers and savings",
-          "source": "Livemint Tech"
-        },
-        {
-          "title": "Google's Gemini AI code breach is being investigated by the FBI",
-          "source": "The Verge"
-        },
-        {
-          "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-          "source": "TechCrunch"
-        },
-        {
-          "title": "A simple blood test catches 3 out of 4 Alzheimer's diagnostic errors",
+          "title": "Scientists unlock nature's secret recipe for a rare cancer-fighting compound",
           "source": "ScienceDaily"
         },
         {
-          "title": "Mint Explainer Will SIM binding make messaging apps safer?",
-          "source": "Livemint Tech"
-        },
-        {
-          "title": "SwitchBot's new AI Art Frame made me rethink color E Ink",
-          "source": "The Verge"
-        },
-        {
-          "title": "How to get the AI pop-ups in your Google Docs to go away",
-          "source": "TechCrunch"
-        },
-        {
-          "title": "Nvidia funded an explosion of AI companies , now it might leave them hanging",
-          "source": "The Verge"
-        },
-        {
-          "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-          "source": "TechCrunch"
-        },
-        {
-          "title": "Bengaluru's Articulus Surgical unveils India-made Pulsar surgical robot: What makes it different? Inside its development",
-          "source": "Livemint Tech"
-        },
-        {
-          "title": "The year AI hacked it all",
-          "source": "The Verge"
-        },
-        {
-          "title": "OPPO Reno17 Series India launch on January 7: 50MP telephoto camera, 4K HDR video and AI features revealed",
-          "source": "Livemint Tech"
-        },
-        {
-          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-          "source": "The Verge"
-        },
-        {
-          "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+          "title": "A grad student's \"crazy\" idea led to a major breakthrough in aging research",
           "source": "ScienceDaily"
         },
         {
-          "title": "Apple's iPhone 18e specs leaked with flagship upgrades: Camera Control, Dynamic Island tipped for first time",
-          "source": "Livemint Tech"
+          "title": "Why Meta AI glasses are banned in the Netherlands Explained",
+          "source": "The Hindu Sci-Tech"
+        },
+        {
+          "title": "Amazon's \"indigenous breads,\" thought to be a fungus, were actually bread",
+          "source": "Ars Technica"
         }
       ]
     },
@@ -543,47 +531,47 @@
       "title": "Development and policy",
       "items": [
         {
-          "title": "Measuring India's green economy: 36 green value chains",
+          "title": "Growth sacrifice from rate hikes low, India cenbank chief tells Times of India",
           "source": "Policy"
         },
         {
-          "title": "Will 2027 be a year of tailwinds for India's economy?",
+          "title": "RBI Chief Sees Limited Hit to India's Growth From Rate Hike",
           "source": "Policy"
         },
         {
-          "title": "India and UK convene 14th Economic and Financial Dialogue (EFD) at New Delhi today",
+          "title": "Ship Financing in India: Infrastructure Status and Bank Loans",
           "source": "Policy"
         },
         {
-          "title": "India retail inflation at 6.17 percent in November, above RBI's 6 percent tolerance limit for second month",
+          "title": "Preview 2027: India's foreign policy navigates turbulence on multiple fronts India News",
           "source": "Policy"
         },
         {
-          "title": "What next for India's 'cockroach' youth movement",
+          "title": "India's GDP grew in double digits in FY22 and FY23, shows new back series",
           "source": "Policy"
         },
         {
-          "title": "Government preparing guidelines for rupees 2,814 cr scheme to promote critical mineral processing: Reddy",
+          "title": "Press Releases",
           "source": "Policy"
         },
         {
-          "title": "Inside India newsletter: Gold's worst drop since 2013 puts India's booming loan industry at risk",
+          "title": "Energy, technology, defence are the pillars of India–Guyana ties: High Commissioner Dharamkumar Seeraj",
           "source": "Policy"
         },
         {
-          "title": "India plans policy roadmap to bring senior citizens back to work",
+          "title": "India economic growth outlook 2027: HSBC sees 7 percent growth, inflation easing to 4.5-5 percent",
           "source": "Policy"
         },
         {
-          "title": "Union Minister Pralhad Joshi says SAHAS scheme to strengthen India's green hydrogen ecosystem",
+          "title": "India's growth seen moderating to 7 percent in 2027, inflation may ease to 4.5-5 percent by December: HSBC MF",
           "source": "Policy"
         },
         {
-          "title": "India's 2026 Foreign Policy: Trade Breakthrough, West Asia War And Diplomatic Balancing",
+          "title": "UP Cabinet clears Ganga Expressway extension to Haridwar, semiconductor policy",
           "source": "Policy"
         },
         {
-          "title": "India's economy in 2027: Five forces that could drive the next phase of growth",
+          "title": "Digitalising India's Distribution Grid: Why Physical Infrastructure Readiness Comes First",
           "source": "Policy"
         }
       ]
@@ -592,80 +580,80 @@
       "title": "Across India",
       "items": [
         {
-          "title": "Retired SC judge SC Sharma to head delimitation commission, CEC Gyanesh Kumar to serve as ex-officio member",
+          "title": "'Friendly people of India': Maldives' Muizzu condoles J and K avalanche deaths after warning 'neighbour' against 'interference'",
           "source": "Times of India"
         },
         {
-          "title": "No proposal to link PDS ration with voter ID, food ministry tells Rajya Sabha",
+          "title": "From New Year resolutions to year-round reinvention",
           "source": "Times of India"
         },
         {
-          "title": "Bills on trademarks, designs and GI sent to standing committee",
+          "title": "'People's resistance' will defeat delimitation 'fraud': Rahul Gandhi",
           "source": "Times of India"
         },
         {
-          "title": "17,785 cases of stone pelting on trains in 5 years",
+          "title": "Calling delimitation panel fraud insult to statute: BJP",
           "source": "Times of India"
         },
         {
-          "title": "Adani rejects Congress claim of 1.5L acres of tribal land gift",
+          "title": "Delimit panel term will end just before 2029 poll announcement",
           "source": "Times of India"
         },
         {
-          "title": "After acrimonious debate in house, Congress skips Lok Sabha Speaker Om Birla's customary tea",
+          "title": "2026 warmest year on record since 1901: IMD",
           "source": "Times of India"
         },
         {
-          "title": "PM Modi lauds party MPs for exposing opposition's 'lies' on tribal issues",
+          "title": "Bangladesh PM Tarique Rahman greets PM Modi and other Saarc leaders, sends new year's gift",
           "source": "Times of India"
         },
         {
-          "title": "Lawyer who abused CJI Surya Kant granted bail",
-          "source": "Times of India"
+          "title": "Boy Found Alive In Avalanche-Hit J and K Village Days After Deadly Tragedy",
+          "source": "NDTV"
         },
         {
-          "title": "Telangana relocates P V Narasimha Rao statue, BJP slams 'petty mindset'",
-          "source": "Times of India"
+          "title": "CSIR NET December 2026 Answer Key, Response Sheet Out; Objection Window Closes January 3",
+          "source": "NDTV"
         },
         {
-          "title": "Ayurveda gurukuls' debut sees 15 applicants per seat",
-          "source": "Times of India"
+          "title": "2 Indian Sailors Missing After Oil Tanker Attacked In Strait Of Hormuz",
+          "source": "NDTV"
         },
         {
-          "title": "Government explores biofertiliser coating to curb diversion of subsidised urea",
-          "source": "Times of India"
+          "title": "Jammu and Kashmir Avalanche Updates: PM Modi Speaks To Omar Abdullah, Lt Governors Amid Crisis",
+          "source": "NDTV"
         },
         {
-          "title": "Jaishankar may go to Israel in January",
-          "source": "Times of India"
+          "title": "Over 65 Dead, Many Missing As Massive Avalanche Buries Village In J and K's Gurez",
+          "source": "NDTV"
         },
         {
-          "title": "Pavan Kapoor takes over as foreign secretary",
-          "source": "Times of India"
+          "title": "IIMC Announces PhD Admissions For 2026-27 Academic Session; 22 Seats Available, Apply By February 10",
+          "source": "NDTV"
         },
         {
-          "title": "Operation Sindoor, 'end of Naxalism' now part of NCERT Class X social science textbook",
-          "source": "Times of India"
+          "title": "Crackdown On Drug Mafia In J and K, Properties Worth rupees 4.47 Crore Seized",
+          "source": "NDTV"
         },
         {
-          "title": "7ft snow, failing health: Ladakh village pleads for evacuation",
-          "source": "Times of India"
+          "title": "Pakistan Says 45 Militants, 23 Soldiers Killed In Two Separate Clashes",
+          "source": "NDTV"
         },
         {
-          "title": "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member",
-          "source": "Times of India"
+          "title": "7 Killed, Including Six-Year-Old In SUV-Dumper Collision In Arunachal",
+          "source": "NDTV"
         },
         {
-          "title": "Held hostage in Libya since 2017, Patna teacher says working as university guard",
-          "source": "Indian Express"
+          "title": "JNU Student Murder Case: Accused Roommate Sent To 14-Day Judicial Custody",
+          "source": "NDTV"
         },
         {
-          "title": "Congress boycotts Speaker tea party, attends that hosted by Rajya Sabha Chairman",
-          "source": "Indian Express"
+          "title": "No OTP, 24 Transactions: rupees 8.13 Crore Stolen From Bandhan Bank Account In Cyberfraud",
+          "source": "NDTV"
         },
         {
-          "title": "Adani Group rejects Rahul Gandhi's tribal land transfer allegations",
-          "source": "Indian Express"
+          "title": "\"High-Danger\" Avalanche Warning Issued For 12 Districts In J and K",
+          "source": "NDTV"
         }
       ]
     },
@@ -673,44 +661,76 @@
       "title": "Around the world",
       "items": [
         {
-          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
           "source": "BBC World"
         },
         {
-          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
           "source": "BBC World"
         },
         {
-          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
           "source": "BBC World"
         },
         {
-          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
           "source": "BBC World"
         },
         {
-          "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+          "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
           "source": "BBC World"
         },
         {
-          "title": "Resident investigated after eight killed in German building collapse",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
           "source": "BBC World"
         },
         {
-          "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
           "source": "BBC World"
         },
         {
-          "title": "Corsican crime figure shot dead in French Riviera",
+          "title": "Former Liberia vice-president ordered back to prison over drug charges",
           "source": "BBC World"
         },
         {
-          "title": "New Dune film to be released in China despite cancellation of premiere",
+          "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
           "source": "BBC World"
         },
         {
-          "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
           "source": "BBC World"
+        },
+        {
+          "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+          "source": "BBC World"
+        },
+        {
+          "title": "'This is no way to live': Cubans call for change after US strikes",
+          "source": "BBC World"
+        },
+        {
+          "title": "Watch: On the ground in Cuba after US strikes",
+          "source": "BBC World"
+        },
+        {
+          "title": "Car leaves path of destruction in Colorado craft store crash",
+          "source": "BBC World"
+        },
+        {
+          "title": "South Africans turn to drones to help tackle sky-high crime rate",
+          "source": "BBC World"
+        },
+        {
+          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+          "source": "BBC World"
+        },
+        {
+          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+          "source": "BBC World"
+        },
+        {
+          "title": "Kim Jong Un urges Cuba to 'safeguard its sovereignty' following US strikes",
+          "source": "Al Jazeera"
         }
       ]
     }
@@ -718,39 +738,39 @@
   "transcript": [
     {
       "title": "Opening",
-      "text": "Good morning Rushil Bhatia. Here is your daily news for Thursday, December 31. In today's briefing: top headlines, bhopal and madhya pradesh, business and markets, money, tax and personal finance, science and technology, development and policy, across india, around the world. Let's begin."
+      "text": "Good morning Rushil Bhatia. Here is your daily news for Friday, January 1. In today's briefing: top headlines, bhopal and madhya pradesh, business and markets, money, tax and personal finance, science and technology, development and policy, across india, around the world. Let's begin."
     },
     {
       "title": "Top headlines",
-      "text": "First, the stories leading the news this morning. 'Hit by dumbbells': Roommate confesses to murdering JNU student over mental harassment. A JNU student was arrested for allegedly killing his roommate with dumbbells after a room fight. Police said the incident occurred early December 30, following repeated disagreements and minor clashes between them. Police recorded statements from students, while the accused described disputes involving harassment and physical assaults. He allegedly returned and struck his roommate with heavy dumbbells during another confrontation, police said. UP seat-sharing deal: SP scales up its offer from 26 to 45 seats, Congress not amused. List Has No Cong Candidate In 30 Dists Robbed? How Sivanandan's World Blitz C'ship dream derailed after arbiter's error. At just 11, British chess prodigy Bodhana Sivanandan stunned the field at the World Blitz Championship, reaching the final after defeating three former world champions. But a controversial arbitration decision in Game 3, later admitted as a mistake, denied her a crucial advantage. With the appeal deadline missed, Zhu Jiner claimed the title, leaving Bodhana's remarkable run overshadowed by injustice. US passes 'Death Bets Act', bans betting on war and deaths, says Senator Adam Schiff. President Trump signed the Death Bets Act, banning platforms from offering wagers on death, war, terrorism, or military operations. The House approved it by voice vote last week after debate over prediction markets and their risks. Officials cited bets tied to Maduro's capture and US-Israeli strikes on Iran, alongside insider-trading fears. Lawmakers said it protects security and prevents profiting from violence. Video call, wedding preps, then bloodbath: How horror unfolded inside Ahmedabad home. Akshat Prajapati attacked his parents and younger brother at their home before fatally injuring himself. His parents Bhaskar and Kavita, and brother Swayam, were injured, while Akshat died at hospital. Swayam told police a quarrel concerned Akshat's February wedding, while possible motives remain under investigation. Forensic teams found bloodstains across the bungalow and recovered a cigarette bearing blood during examination. Rhode Island buyers lose $1.4 million property deal over neighbour's trees. In 2020, Congdon Hill agreed to purchase a Providence property from Carlsten for $1.4 million, accepting a tree-trimming plan for nearby land and agreeing to cover the work. The buyers later sought additional cutting and refused to close, leading a court to find a material breach. The Supreme Court upheld that ruling and lost-rent damages, but ordered a recalculation excluding improperly counted rental income and expenses. Microsoft's 60,000 buyouts and IBM's relocate ultimatum: What exiting tech staff get. Microsoft employees in four countries who accepted the company's exit offer are scheduled to leave on December 31. The programme was available to 60,000 workers, with some sales and engineering teams excluded, and severance determined by tenure and level. Reports say five to eight percent accepted, more than Microsoft expected, and the company plans to assess the programme. New Zealand players' secret exchange after MCG Test? Viral video. A video showed Nathan Smith handing an object to Devon Conway as New Zealand players left the field. The exchange prompted social media speculation, though the clip did not reveal what Smith had passed to Conway. New Zealand chased 201 at the Melbourne Cricket Ground, reaching 27 for one before rain stopped play. Conway was run out for 19, while Rachin Ravindra and Henry Nicholls remained at the crease. Delimitation commission: CEC Gyanesh Kumar to be member, retired SC judge to head. Australian woman agrees to alter cat enclosure after neighbour's council complaint. After a neighbour complained about an Australian homeowner's backyard cat enclosure, Lake Macquarie City Council officers inspected the property repeatedly and asked Mikayla to pause construction while they reviewed planning rules. New South Wales exemptions apply only if animal shelters meet limits for size, height, boundary distance and drainage. Mikayla replied to an enforcement notice and agreed to changes; the council says no formal order has been issued. Why giving children phones during tantrums may affect emotional regulation. Using a phone to soothe a distressed toddler may offer quick relief, but making screens the first response can raise concerns. A 2021 study involving 269 toddlers associated parental screen soothing with problematic media-use patterns and stronger reactions when devices were taken away. Temperament mattered, too. Researchers distinguish occasional use during travel or medical visits from routine distraction at home, where reassurance, toys, and emotional coaching can help. China's next naval leap: Sixth-gen fighter jets for aircraft carriers, report reveals. China's ambitions to establish itself as a formidable blue-water naval power are gathering pace, with Beijing now exploring the possibility of deploying sixth-generation fighter jets from its aircraft carriers."
+      "text": "First, the stories leading the news this morning. Avalanche buries J and K village along LoC, 31 bodies recovered, 25 still missing. At least 60 people died in avalanche and snow-related incidents across Jammu and Kashmir and Ladakh since December 26. In north Kashmir's Gurez valley, 31 bodies were recovered after an avalanche buried Gund Gul Sheikh village on December 27, while 25 remained missing. Rescue operations continued amid heavy snowfall, communication blackouts and sub-zero temperatures. JNU student murder: How 'female friend' came between 'best friends'. A 20-year-old JNU engineering student was arrested for allegedly killing roommate and classmate Ravi Teja. Police said Amgothu Narendhar struck Ravi with a dumbbell during a confrontation inside hostel room. Their relationship reportedly worsened over money disputes, room-sharing schedules and Ravi's friend visiting their room. The confrontation occurred between 2am and 3am Wednesday, after Ravi allegedly objected when Narendhar returned. New USCIS rules clarify when US can share citizen and Green Card data locally. Effective December 29, USCIS updated guidance on sharing immigration and citizenship information with government agencies. The memo says disclosures must be authorized by law, while Privacy Act protections remain against unauthorized sharing. USCIS may provide records to state and local governments upon request when legally permitted. The agency encourages reporting misconduct, fraud, abuse, and scams, and notes online tools support case updates, address changes, and appointment rescheduling. 75+ Happy New Year messages, greetings, wishes and quotes for 2027. New Year celebrations give people a chance to look back, reconnect, and imagine what lies ahead in 2027. This collection offers thoughtful and funny greetings for family, friends, partners, colleagues, teachers, and neighbours, including those separated by distance or navigating difficult times. Messages span health, success, affection, gratitude, and humour, while quotes and playful resolutions encourage hope, perseverance, kindness, and personal growth. ITAT Mumbai grants tax relief over rupees 74.75 lakh Nashik land rights deal. In December 2003, a man entered into a memorandum of understanding (MOU) with a builder to purchase a plot of land in Nashik for rupees 4 lakh. The man paid the builder an advance of rupees 25,000, with the remaining rupees 3.75 lakh to be paid once the final layout received approval and possession of the plot was handed over. However, the deal remained incomplete as the property became entangled in prolonged disputes and legal issues. Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz. Oil prices jump as Trump weighs fresh strikes against Iran; Brent crude soars 7 percent to $90. Oil prices climbed Friday as Iran war developments heightened fears of wider Middle East escalation. Brent crude topped $90 per barrel, while West Texas Intermediate reached $80.87. Traders reacted to conflict risks as Trump's security officials reviewed next steps; reports said he weighed strikes but had made no decision. Iran signaled readiness for renewed fighting, Saudi authorities issued a warning near Riyadh, and Houthis claimed attacks on energy sites. ICICI Bank app down: What the 'DDOS Attack Detected' error means, and what to do now. ICICI Bank customers faced an iMobile app outage on December 31, with some seeing a 'DDOS Attack Detected from Requestor' login error. The bank has not confirmed a cyberattack or given a cause. A DDoS attack floods servers with fake traffic, and filters meant to stop it can block genuine users. Here is whether your money is at risk and what to do if the app is down. PM Modi rings in 2027 with new year wishes, shares Rigvedic verse on wisdom and resolve. Why some people struggle to throw away leftover food kept in the fridge. Saving food can be practical: leftovers may be affordable, convenient, tasty, and less wasteful. For some people, family expectations about clearing their plates linger into adulthood and make discarding food feel wrong. Research suggests perceived scarcity may encourage extra purchases, while food insecurity can lead to stockpiling; neither pattern alone signals trauma. USDA guidance recommends prompt refrigeration and eating leftovers within three to four days or freezing them. 'Neighbour wants puppet govt': Maldives President Muizzu jabs India. Ohio couple lose 60-foot driveway dispute after court cites 1964 map. An Ohio appeals court upheld neighbours' rights to use a shared driveway entrance, relying on easements shown in a 1964 subdivision plat. The Werveys, who purchased 76 acres, had sued to block access. Deeds referring to Ridgewood Acres provided constructive notice of roadway rights, including driving, walking and parking. The judges said public maintenance was not required and ordered the couple to cover appeal costs."
     },
     {
       "title": "Bhopal and Madhya Pradesh",
-      "text": "Now, news closer to home in Bhopal and across Madhya Pradesh. MP Introduces Home Examination Facility For Class 9 And 11 Students With Severe Disabilities In Landmark Inclusive Education Initiative. Madhya Pradesh has introduced a home examination facility for Class 9 and 11 students with severe and multiple disabilities. MP Guest Teachers Face Replacement Amid Ongoing Protest In Bhopal As Education Department Forms Committee To Address Demands. Protesting guest teachers in Madhya Pradesh face uncertainty as education authorities initiate replacement procedures despite the formation of a committee to examine their grievances. MP Weather Update Bhopal's Day Temperature Plunges 8.2°C In Two Days, Damoh Coldest At 17°C, Fog Alert Across Several Districts. Madhya Pradesh shivered as day temperatures plunged across the state on Wednesday. Bhopal Army Day Parade 2027 Online Seat Bookings To Open From January 1, CM Mohan Yadav Likely To Launch Dedicated App. Online seat bookings for Bhopal's Army Day celebrations will open on January 1 through a dedicated mobile app likely to be launched by CM Mohan Yadav. Bhopal's daytime high falls 8.2°C in two days as cold and fog set in. Indore Year Ender 2026 From Deadly Accidents And Shocking Crimes To Political Clashes, A Year Of Tragedies That Shook The City. Indore and surrounding areas witnessed several tragedies in 2026, including a fatal SUV collision, a deadly house fire linked to EV charging, a police inspector's death, political violence in Depalpur and the sexual assault and murder of a minor girl, triggering widespread public outrage. BIS and Madhya Pradesh Department of Animal Husbandry and Dairy Organize Stakeholders' Meet on Quality Control Orders for Cattle Feed and Feed Ingredients. Bhopal police register case over allegations of concealed identity. Bhopal Metro pillars in Karond Mandi to be rebuilt after alignment flaw. Bhopal footballer Lavanya Shukla selected for Delhi club in Indian Women's League. Police probe alleged fake-officer robbery linked to Bhopal crash victim. Pankaj Tripathi joins audience at Bharat Bhavan as theatre festival ends. Bhopal crash inquiry examines alleged loan and job fraud claims. HM Shah sets December 31, 2029 deadline to make Madhya Pradesh drug-free. Roads dug up today, extra sewerage charges tomorrow in Bhopal: Shahpura residents face double whammy. Bhopal AQI surges to 258 as air quality slips from moderate to very poor in 3 days. Madhya Pradesh consumer commission rejects couple's appeal over childbirth complications. Yezdi Roadster price in Bhopal - December 2026 on road price of Roadster in Bhopal. Indore Municipal Corporation Appointment Fraud Case Lokayukta Books Two Additional Commissioners, Four Others Over Alleged Fake Identity And Illegal Recruitment. Indore Lokayukta booked two IMC additional commissioners, three other civic officials and a woman employee over an alleged fraudulent compassionate appointment. A coal worker found just rupees 254 in his PF account despite nearly rupees 90,000 being deducted from his wages."
+      "text": "Now, news closer to home in Bhopal and across Madhya Pradesh. MP Guest Teacher From Singrauli Dies After Falling Ill During Statewide Protest In Bhopal. Guest teacher Kamalbhan Singh Gaur from Singrauli died after falling ill during the ongoing statewide guest teachers' protest in Bhopal. Bhopal Observation Home Escape: Three Juveniles Apprehended From Jhansi Hotel, Four Still At Large. Bhopal police apprehended three juveniles from a hotel in Jhansi after they escaped from the Shyamla Hills observation home on December 21. Madhya Pradesh Government Promotes 18 IAS Officers to Super Time Scale. Madhya Pradesh plans new cancer care equipment and robotic surgery for 2027. Bhopals rupees 214-Crore Hanging Bridge Has No Entry or Exit Approach Roads. MPW versus BengaW: Madhya Pradesh Women versus Bengal Women, Quarter-Final, 5 Jan 2027 – Stats Senior Women's One-Day Trophy Elite 2026/27 Match Centre. Bhopal tourism venues plan live music and fireworks for New Year celebrations. Police bring three Bhopal observation-home escapees back from Jhansi. 'Love Jihad' allegations after Bhopal crash: SIT examines WhatsApp chats, hostel CCTV, financial links of 7 occupants. Temperatures dip below 10°C in 10 MP cities: Bhopal sees severe winter for third consecutive year, cold wav. Irregularities alleged in audit tender for VB-G Ram G scheme: Questions raised over rupees 10,000-crore project; . Madhya Pradesh: Three IPS Officers Transferred. Bhopal to witness Indian Army's valour: Bunkers and tank operations spread across 100 acres; 2.8-km parade . Indore Doctors Launch 'Safed Coat' WhatsApp Platform Offering Free Medical Guidance; Around 1,000 People Join. A group of Indore doctors launched 'Safed Coat', a WhatsApp-based platform offering free medical guidance, health awareness and second opinions. Madhya Pradesh Government Promotes Two Senior IAS Officers as Principal Secretaries. From Bhopal classrooms to Delimitation Commission: Justice SC Sharma's MP connection. India beat China 3-1 to win Women's Asian Champions Trophy: Salima Tete-led hockey team clinches hat-trick . Vendors, walkers and riders fight for space on roads, footpaths in Bhopal. Heart Attack Emergencies Double Amid Cold Spell In Indore; Cold-Related Ailments Triple At MY Hospital. Emergency heart attack cases at Indore's Super Speciality Hospital doubled from 10 to 20 daily amid the prevailing cold spell. Every corner of Ujjain to be revamped for Simhastha: MP set for a transformation in 2027; new medical colle."
     },
     {
       "title": "Business and markets",
-      "text": "Moving to business, the economy and the markets. Dividend stocks today: IRCON, RVNL record date; check amount per share, history, yield, payment date. Dividend stocks today: Two railway stocks are trading ex-dividend today, December 31. Check how much IRCON and RVNL shareholders will receive and when US markets today: Nvidia, AMD, Broadcom shares under pressure! What's dragging AI stocks lower as Nasdaq slides?. US markets today: Nvidia shares declined 2.46 percent to close at $136.67. Advanced Micro Devices (AMD) fell 0.82 percent to $473.05, while Broadcom dropped 1.08 percent to $393.69. Stock to buy today for intraday: Religare Broking picks Meesho; check target price, stop loss. Stock to buy today for intraday: Brokerage firm Religare Broking has recommended Messho shares for intraday trading today. It has assigned a target price of rupees 294, implying an upside of 7 percent from the previous close of rupees 274.35 on NSE. The sectors that stood out in a turbulent year for the Nifty. Nifty Pharma led sectoral indices with a 37 percent gain, while defence rose 20 percent , though returns were concentrated in a handful of stocks. Banks, capital goods and realty also advanced. Auto was flat, while IT fell 14 percent and FMCG dropped 12 percent . Gold Slips as Energy Prices Lift Yields Before US Inflation Data. Gold slumped as rising energy prices pushed bond yields higher ahead of key US inflation data due later this week. US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off?. US markets today: Nvidia shares fell 2.5 percent , while Meta Platforms declined 2.2 percent . Alphabet dropped 1.2 percent , and Apple lost 0.9 percent . Microsoft bucked the trend, gaining 0.2 percent , even as technology stocks remained under pressure. Patanjali Foods shares: rupees 7,459 crore market cap wiped out as stock crashes 23 percent in one day Buyback board meeting date. Patanjali Foods share price fall reason: One day's crash of 23 percent erased Patanjali Foods' market cap by rupees 7,459 crore. market experts said that fall in Patanjali Foods shares points to a broader loss of confidence after the company put buyback plan on hold. Small-caps beat gold and bonds, but large-caps may lead in 2027. Domestic inflows and strong profit growth lifted small cap stocks past bullion and bonds in a turbulent year. With valuations turning attractive, market leadership is expected to shift toward large-caps in 2027, while bonds may offer steadier returns. Modi asks ministries to tap FTA opportunities. PM Modi has asked ministries to prepare time-bound action plans to leverage India's FTAs with the EU, US and Canada, aiming to boost exports, manufacturing and global market access for Indian products. Market set to snap 10-year winning streak in 2026. Profit booking amid rising crude and interest rates keeps the Nifty from settling above the December 2025 level of 26,129.6. Trump keeps Chinese wheels off American roads. US President Donald Trump has signed legislation banning Chinese cars from the US market until at least 2042, a White House official told Reuters. Top stocks to watch today: Yes Bank, BHEL, Adani Group, IRFC shares in focus on Thursday, Dec 31 Full list here. Top stocks to watch today, Wednesday, 30 December 2026: Yes Bank, BHEL, Adani Group stocks, RBL Bank, IRFC, Zydus Lifesciences among shares in focus on Thursday. India watches closely; radicals threaten B'desh ties. India is monitoring Bangladesh amid threats by radical groups to diplomatic sites and student leaders' demands for action against New Delhi. US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?. The US Fed's December 2026 meeting minutes signal further rate hikes in 2027 as inflation remains elevated. Policymakers flagged persistent price pressures, strong economic growth, and a stable labour market, while emphasising that future rate decisions will depend on incoming economic data. Who is Justice Satish Sharma, Delim Comm head. Delimitation commission of india chairman 2026: Former Supreme Court judge Justice Satish Chandra Sharma will lead India's Delimitation Commission. Where Will Tata Power stock be in the next five years?. Tata Power's renewable expansion and new projects offer growth potential, but slowing profit growth, margin pressure, rising debt and unresolved legal risks could weigh on returns. CM Kamal Yojana 2026: how to check status online. Women who have applied for Uttar Pradesh's CM Kamal Yojana can track their application and payment details on the scheme portal using an application number or registered mobile number. Reliance and Adani led wealth creation in 2026. Who will top the charts in 2027?. A Mint analysis of India's 10 largest conglomerates finds that only five added market value in 2026, with Reliance's gains boosted by Jio's listing. As Tata and Godrej extend their declines, the race for wealth creation in 2027 will hinge on earnings growth, margins and execution. Weather Today, Dec 31: Fog, cold wave, snowfall alert. As India prepares to welcome 2027 on December 31, the IMD forecasts fog in several regions. Trump mulling new attacks on Iran: Reports. Trump is weighing new strikes against Iran amid attacks and stalled negotiations, according to reports. Here are the market surprises investment advisors are bracing for in 2027. Investment advisors outline how some Wall Street consensus expectations for next year might not pan out. Foreign asset declaration deadline ext to Jan 31. A new deadline gives eligible taxpayers until January 31, 2027, to use FAST-DS 2026, after the government added a month. The US Benchmark Yield Is Set to End the Year at 25-Year Peak. The US Treasury market's benchmark yield is set to end the year above 5 percent for the first time since 2001, capping a yearly increase driven by inflationary angst and higher interest rates. Israel's new PM yet to get official home from Bibi. Gadi Eisenkot is staying in a hotel while Benjamin Netanyahu remains in the apartment in Jerusalem. UN enters 2027 in uncharted waters. Catherine Pollard will lead the United Nations temporarily from Friday, as major powers remain unable to select a successor. Large-caps may offer better value than small-caps going into 2027. While small and midcaps are still expected to deliver stronger earnings growth, much of that optimism is already reflected in their prices, prompting fund managers to favour largecaps. EAM may visit Jordan, Palestine, Israel in Jan. Union minister Jaishankar is reportedly expected to visit Jordan, Palestine and Israel in January 2027. After losing out to Taiwan and South Korea, can Indian equities reclaim global investor interest in 2027?. After lagging Taiwan and South Korea for much of 2026 as global investors chased AI-linked markets, Indian equities have staged a sharp comeback since November on improving earnings, lower oil prices and more attractive valuations. SA-W clinch T20I series 2-1 to beat India. South Africa beat India by seven wickets in the third T20I to win series 2-1. Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags. Chinese stocks are ending the year on a dour note, as early optimism fueled by AI-driven gains gave way to pressure from a sluggish economy, geopolitical concerns, and stiff competition from other Asian markets."
+      "text": "Moving to business, the economy and the markets. Dividend, buyback record date today, 1st January 2027: IRCTC, Kama Holdings; check details, history. IRCTC has declared an interim dividend of rupees 6 per share, while Kama Holdings has announced a rupees 350 crore share buyback. January 1 is the record date for both corporate actions. Here's a look at the details and the companies' dividend and buyback history. Gold heads for worst annual loss since 2013 as rate hike fears weigh. Spot gold rose 1.6 percent to $3,579.68 per ounce by 1:42 p.m. ET (1714 GMT), after touching its lowest ‌level since November 25 earlier in the session China's new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? Full list. China new trade rules from January 1: China has announced to reduce provisional import tariffs on 936 product categories. This will benefit several Indian exporters from sectors like pharma, chemicals, steel, and shrimp. Take a look at the stocks that may benefit from China's new trade policy. Oil top gainer among commodities in 2026, precious metals take a beating. Looking ahead, analysts said they expected improved energy supplies to cap oil prices with geopolitical tensions and depleted inventories limiting the downside US markets today: Why did Nasdaq, Dow Jones and S and P 500 end 2026 in red? 3 key factors behind Wall Street's sell-off. US markets today: The Dow Jones Industrial Average declined 0.88 percent to close at 49,520.78 on Thursday, December 31. The S and P 500 dropped 0.90 percent to 7,265.61, while the technology-heavy Nasdaq Composite fell 0.96 percent to 24,493.17. Stock Market LIVE: GIFT Nifty drops 100 pts; Brent tops $90 as Trump weighs new attack on Iran. Sensex Today Stock Market LIVE Updates Friday: The GIFT Nifty indicated that the Nifty50 may open sharply lower. Most Asian markets were closed for a holiday Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct. Stock market 2027 predictions: Brokerage firms Jefferies, JPMorgan, Goldman Sachs, Nomura, Macquarie have shared their outlook in Indian stock market and set their targets for Nifty index. Brokerages believe that Nifty may cross 29,000 and move toward 30,000 by December 2027. Nifty50: Analysts flag a cautious start to New Year 2027 as Brent soars. Hariselvan Radhakrishnan of HST Wealth believes that domestic institutional participation and stock-specific activity are likely to play a greater role in shaping market direction on Friday. Indian shares to open lower as Mideast worries push oil above $90. Tehran said it was prepared for a return to all-out warfare, dampening risk sentiment. Brent climbed 7 percent to $90.2 a barrel. Stocks to watch: Cupid, Lupin, Adani Energy, NCC, L and T, HDFC Life, Axis Bank. Stocks to watch today: Cupid, Lupin, Adani Energy, NCC, L and T and Rail Vikas Nigam are among the stocks in focus on key business developments. US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses?. US markets today: Nvidia shares fell 1.33 percent to close at $134.85, while Advanced Micro Devices (AMD) declined 1.41 percent to $466.37. BSE, RBL: Motilal Oswal Wealth Management shares 6 fundamental stock ideas. BSE has increased transaction charges on Sensex and Bankex options by 9.2 per cent to rupees 3,550/crore, effective 1 January 2027, bringing pricing nearly at par with NSE. Central banks sensitive to gold prices, but 2027 buying may beat 10-year average: WGC's Kavita Chacko. Price movements can influence when and how much central banks buy. A slower pace of buying does not necessarily imply a change in gold's strategic role. Markets in 2027: How to position portfolio in January? Experts guide. Data shows the Nifty 50 has declined for eight straight years in January, with a positive close last seen in 2018 when the index clocked a 4.72 per cent increase. Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday, Jan 1 Full list here. Top stocks to watch today, Friday, 1 January 2027: Cupid, Axis Bank, Adani Energy Solutions, RVNL, Lupin among shares in focus on Friday. Sebi notifies tighter tenure norms for exchange MDs, interest directors. The revised norms cap managing directors' tenure at eight years at a single exchange and restrict public interest directors to two three-year terms across institutions. RBI tightens norms to curb digital fraud. Effective January 1, RBI rules will compensate customers for digital-fraud losses, including cases involving negligence. Stock market outlook today, Jan 1: Sensex, Nifty prediction-DJIA, S and P, NASDAQ, GIFT Nifty cues. Stock market prediction for Friday, 1 January, 2027: The Indian stock market benchmark indices, Sensex and Nifty 50, are expected to open on a negative note on Friday. Chang Chung Ling moves SAT against Sebi's rupees 20 lakh penalty in Adani case. The Taiwanese investor has approached the Securities Appellate Tribunal against Sebi's penalty for allegedly failing to furnish complete and accurate information in the Adani probe Fresh Hormuz attack leaves 2 Indians missing. A Liberia-flagged tanker carrying Indian seafarers was struck by a projectile near Fujairah on Thursday. Raja Venkatraman recommends three stocks for 1 January. Market expert Raja Venkatraman shares his top stock picks for 1 January. Here's his technical outlook and trade strategy. Market outlook 2027: Can cheaper oil, easing yields revive Indian equities?. The yield on the benchmark 10-year government bond ended the year at 7.30 per cent. The five-year government bond yield rose more sharply, hardening by 89 bps during the year What's open on New Year's Eve and New Year's Day. What's open and closed on New Year's Eve 2026 and New Year's Day 2027? Stock recommendations for 1 January from MarketSmith India. MarketSmith India reveals its top stock recommendations for today, 1 January. Get expert insights into the best-performing stocks to guide your investment decisions. 2026: The rise and fall of Nifty 50 amid oil shocks and geopolitical risks. The Nifty 50 moved 2 per cent or more on 11 trading days in 2026, with the US What's open across the US on New Year's Day 2027?. What's open and closed on New Year's Day 2027? US Treasury Benchmark Ends the Year at Highest Level Since 1999. US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, with the 10-year rate ending at its highest level in almost three decades. Volume shocker: Motherson Sumi Wiring stock tanks 10 percent ; nears 52-week low. Till 02:46 PM on Thursday, a combined 76.61 million shares representing 1.2 percent of Motherson Sumi's total equity changing hands on the NSE and BSE."
     },
     {
       "title": "Money, tax and personal finance",
-      "text": "Now to your money — taxes, savings and personal finance. Gold rate today Tanishq versus Malabar versus Kalyan versus Joyalukkas December 31, New Year's Eve; check 22K gold cost in your city. Gold prices in India: 22K gold rates varied across leading jewellery retailers on December 31, New Year's Eve. Tanishq quoted the highest rate at rupees 1,15,350 per 10 grams, followed by Kalyan Jewellers, Joyalukkas and Malabar Gold and Diamonds. Roast your 2026 finances: 8 warning signs your money management needs a reality check. Roast your 2026 finances with these 8 warning signs of poor money management. Learn how to control spending, clear debt, build savings and plan for 2027. India's household debt climbs to 45.9 percent of GDP; RBI warns of multiple loans and pressure on borrowers' repayment capacity. India's household debt rose to 45.9 percent of GDP in March 2026, prompting the RBI to flag unsecured borrowing, multiple personal loans and repayment risks, particularly among lower-income borrowers. Are SBI, HDFC and ICICI banks open or closed today on New Year's Eve, 31 December? Check January 2027 bank holiday list. Bank holiday today: Banks will remain open across most of India on 31 December 2026, with a regional holiday only in Aizawl (Mizoram) for New Year's Eve. All public and private-sector banks, including SBI, HDFC Bank and ICICI Bank, will operate normally elsewhere. EPF balance in 2026: 5 things salaried employees should verify before the New Year 2027. Salaried employees should check their EPF balance, monthly contributions, interest credit, KYC details, previous employer transfers and e-nomination before 2027. Here are five important EPFO account checks that can help prevent errors and make future PF claims easier. Why Indians now buy their first home at 40, not 36: How prices, inflation and later marriages changed the timeline. The median homebuyer age in India has risen from 36 to 40 in a decade. A Square Yards report of 24,000 deals explains why. Taking a gold loan? 5 things to check before pledging family jewellery, from loan interest rates to repayment rules. Gold loans have grown rapidly as rising gold prices increased borrowing capacity. But with prices correcting, borrowers may get less against the same jewellery. Here are five things to check before taking a gold loan, from interest rates and LTV limits to repayment rules and auction risks. Have a gold loan? 8 new RBI rules on valuation, loan limits and repayment you should know. Have a gold loan? Know the 8 new RBI rules effective April 1, 2026, covering gold loan limits, 85 percent LTV, jewellery valuation, repayment rules and borrower protection. Travelling to South Korea? These 3 credit cards can save you from submitting ITR for visa from January 4. For frequent travellers who hold one of the 3 cards, the change could cut down on paperwork, since gathering IT rupees and bank statements is often one of the more time-consuming parts of a visa application. Why banks can still seek probate of a will?. Probate is no longer compulsory under the law, but banks may still seek it in certain cases. Here's when heirs can ask a bank to accept a will without probate. Bank cyber fraud wipes out your balance? Who is liable and can you get your money back?. Over the past few weeks, several banks have reported cyber incidents, including breaches, fraud, unauthorised transactions, and temporary shutdowns of digital services. MMAPSP Yojana Himachal Pradesh: CM transfers rupees 6.66L to 222 women; what is rupees 1500 monthly scheme aid? Check eligibility. Himachal Pradesh Chief Minister Sukhvinder Singh Sukhu transferred rupees 6.66 lakh to 222 women in Nadaun and Manali under the MMAPSP Yojana. Each received rupees 3,000 for two months of assistance. The scheme provides eligible women rupees 1,500 monthly. Gold, silver prices crash in 2026: What drove the sharp correction and should investors buy these metals in 2027?. Gold and silver prices have corrected sharply in 2026 after hitting record highs. What drove the sell-off, and can precious metals recover in 2027? Key factors and price outlook explained. New money rules from January 1: Banking rules, fraud compensation, credit card charges and more. From January 1, 2027, banks will not be required to send SMS alerts for electronic banking transactions of rupees 500 and below. From salary slips to capital gains: Tax mistakes salaried investors should avoid. Some of these mistakes only trim returns, while others can lead to tax notices or long-term stress. Here are the common tax mistakes salaried investors should watch out for. Income tax changes in 2026: 5 major updates taxpayers should know. Your income-tax slabs and rates remained unchanged in 2026, but several important rules around taxation and compliance changed. Baini Bhuli Yojana Uttarakhand 1st instalment: rupees 10,000 disbursed; How to check status online for money transfer. Uttarakhand Chief Minister Pushkar Singh Dhami released the first rupees 10,000 instalment of the Baini-Bhuli Yojana on December 30, 2026. Eligible women in self-help groups will receive rupees 20,000 in two DBT payments to support financial independence and livelihood activities. Income tax alert! Government decides to extend last date for filing declarations under FAST-DS 2026 - check new deadline. The government has extended the FAST-DS 2026 deadline to 31 January 2027, giving taxpayers more time to disclose foreign assets and income. Over 36,000 taxpayers have already declared foreign assets worth more than rupees 22,000 crore. Matrimony firm fails to provide promised matches for client's son, consumer commission orders rupees 65,000 payout - Case. The company could not arrange premium matches for his son within the stipulated time and instead also sent some fake profiles, the complainant claimed. PPF versus NSC versus SCSS interest rates in 2027: Could PPF investors get higher returns from January? Here's what to know. PPF may have a stronger case for an interest rate hike in 2027 than NSC and SCSS, as RBI data shows its current rate trails the formula-based benchmark. Here's what the December 31 decision could mean for small savings investors. 94 percent of active large-cap funds beat the benchmark in 2026: Should you choose them over index funds in 2027? Expert views. 94 percent of active large-cap and mid-cap mutual funds beat their benchmarks in 2026, compared with just 12 percent of large-cap funds in 2025. Experts explain whether investors should choose active funds over index funds in 2027 and what to consider before investing. Planning to buy a house in 2027? Check these 5 home loan factors, including down payment, EMI and interest rates. Planning to buy a house in 2027? From arranging the down payment and calculating affordable EMIs to interest rates and hidden costs, here are five financial factors to consider before taking a home loan. Still paying for Aadhaar Updates? One free update window shuts tomorrow, 31 Dec: Are you missing these 3 key deadlines?. Aadhaar holders, one free update deadline ends December 31. Check three important UIDAI deadlines in 2027 for email, documents and children's biometrics. Best performing mutual funds in India in last 1 year, all top 5 schemes from healthcare sector check returns in 2026. The top five equity mutual funds in India have delivered returns of over 40 per cent in the past one year. All five are from the healthcare and pharma sector. Traffic e-challan pending? Maharashtra, Kerala offer up to 50 percent off till January 31, 2027; Check if you qualify now. Have an old e-challan pending? Maharashtra and Kerala are offering up to 50 percent discounts on eligible traffic fines until January 31, 2027. Check eligibility. Maiya Samman Yojana: rupees 2,500 payment update, which Jharkhand districts have received the money and how to check status. Jharkhand has started crediting the rupees 2,500 November instalment to beneficiaries in several districts. Check the latest payment update, status of the 28th instalment and how to verify whether the money has reached your bank account. Telangana keeps EVs 100 percent tax-free till Dec 2027 after 2.33 lakh vehicles enjoyed waiver costing rupees 2,577 crore. Telangana has extended its 100 percent road tax and registration fee exemption for electric vehicles until December 31, 2027, after 2.33 lakh EVs benefited from the waiver. SEBI's big mutual fund changes in 2026: New rules on costs, schemes and investor protection; what could change in 2027?. SEBI introduced major mutual fund changes in 2026 covering expense ratios, scheme categories, gold ETF valuation, and folio security. Further changes in 2027 include demat SWP and STP facilities, the PRIM framework, and net settlement of cash-market trades."
+      "text": "Now to your money — taxes, savings and personal finance. Paid your last EMI? 7 important steps borrowers must follow to ensure their loan is officially closed in January 2027. Paid your last EMI? Check these seven important loan closure steps, including obtaining a no-dues certificate, retrieving property documents, cancelling EMI mandates and updating your credit report to avoid future financial complications. New Year bank holiday, January 1, 2027: Are banks open or closed today on New Year's Day?. Banks will close in eight states and territories on January 1, 2027, for New Year's Day. Branch services elsewhere will operate normally, but January holidays differ by state and local observances. The calendar includes Missionary Day, Makar Sankranti, Pongal, Thai Poosam and Republic Day, alongside observances honoring Swami Vivekananda and Netaji Subhash Chandra Bose. Republic Day on January 26 is the only nationwide holiday; other closures are regional. Where to invest in 2027: Check stock market outlook this year for your short-term and long-term goals. Investors should stay invested through market volatility, avoid chasing past returns and align investments with financial goals, timelines and risk tolerance. New Year gold rates: Tanishq versus Malabar versus Kalyan versus Joyalukkas; check 22k gold prices in your city on 1 January 2027. Gold rate today: 22k gold prices vary across leading jewellery retailers on New Year's Day, 1 January, with Tanishq quoting rupees 1,16,000 per 10 grams. Check the latest rates from Malabar Gold and Diamonds, Kalyan Jewellers and Joyalukkas across major Indian cities. KVP interest rate January-March 2027: 7.5 percent return retained; check when your investment will double and maturity period. The government has retained the Kisan Vikas Patra interest rate at 7.5 percent for January-March 2027. Find out when your investment doubles, the maturity period, tax implications and key features of the government-backed savings scheme. 7 money habits financially successful people build in their 20s and 30s. Discover 7 smart money habits to build wealth in your 20s and 30s, from saving and early investing to managing debt, insurance and financial planning. Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list. Bank holiday on 1 January 2027: All public and private sector bank branches, including those of SBI, HDFC Bank, ICICI Bank, Axis Bank and PNB, will remain closed in Aizawl, Chennai, Gangtok, Imphal, Itanagar, Kohima, Kolkata, and Shillong on account of New Year's Day. Gold loan versus personal loan in 2026: Which saved you more money on a rupees 1 lakh loan?. Gold loan versus personal loan in 2026: Find out how much you could save on a rupees 1 lakh loan, compare interest rates, processing fees, repayment tenures and risks before borrowing. Paytm Payments Bank's Atal Pension Yojana registration cancelled: What existing subscribers should know. PFRDA's decision follows the Reserve Bank of India's (RBI) move to cancel Paytm Payments Bank's banking licence on April 24, 2026. Before the licence cancellation, the central bank had barred the lender from accepting fresh deposits, credits and top-ups in customer accounts from early 2024. Start 2027 right: 5 SIP and investing resolutions you should make now. Make smarter mutual fund investments in 2027 with five resolutions covering financial goals, emergency funds, portfolio diversification, fund selection and SIP discipline. Short-term capital gains tax: Can you claim a rupees 25,000 Section 87A rebate? What the latest ITAT ruling says. ITAT has allowed a taxpayer's rupees 25,000 Section 87A rebate claim on short-term capital gains for AY 2024-25. Here's what the ruling means for equity investors and taxpayers who were denied the rebate. BSNL pensioners seek 15 percent fitment benefit under 3rd PRC: What is the demand and when could pension revision take effect?. BSNL and DoT pensioners have renewed their demand for a 15 percent fitment benefit under the third PRC, seeking pension revision from January 1, 2017. Here's why the demand has remained pending and what the government has decided so far. Is AI coming for your job? These 5 occupations face the biggest automation risk; 3 skills could protect your career. There has been a lot of chatter around artificial intelligence taking our jobs. Bank of India cheque book alert: Check if your old cheques will stop working from January 1. Bank of India will stop accepting old-series cheque leaves without a prescribed code from January 1, 2027. Check who needs a new cheque book and what customers should do. 8th Pay Commission in 2027: What central government employees and pensioners can expect on salary, pension and arrears. The Commission, headed by Justice Ranjana Prakash Desai, is expected to submit its recommendations by May 3, 2027, when its 18-month mandate ends. EPFO 3.0 rollout: Can you withdraw PF money through UPI and ATMs from early 2027? What to expect. After several major PF reforms in 2026, the Employees' Provident Fund Organisation (EPFO) is yet to launch its ambitious EPFO 3.0 initiative. RBI Financial Stability Report flags inflation risks: Will interest rates rise further in 2027? Expert weighs in. The RBI has flagged risks from persistent food and oil price pressures in its December Financial Stability Report. With the repo rate already up 75 basis points, economists assess whether another hike is likely in 2027 and what it could mean for home loan borrowers and FD investors. Mutual funds in 2026: Small-caps lead returns, large-caps stage a comeback and SIFs emerge. The year 2026 tested mutual fund investors as the market correction continued. ICICI Bank digital services down: How to process transactions amid outage? Check precautions, alternate ways to pay. ICICI Bank customers reported trouble accessing the iMobile app and internet banking on December 31, including failed logins, balance checks and payments. The bank blamed an internal technical issue, denied a cyber breach and said it was working to restore services. 8th Pay Commission: Will Budget 2027 announce salary and pension hikes for central govt employees? What we know so far. Central government employees and pensioners await clarity on the 8th Pay Commission ahead of Budget 2027. With consultations continuing, the fitment factor, salary hike, pension revision and arrears remain unconfirmed. PPF, SCSS, NSC rates unchanged for January-March 2027: Check what savers will earn now. The government has kept small savings interest rates unchanged for January-March 2027. PPF will offer 7.1 percent , SCSS 8.2 percent and NSC 7.7 percent . Check the full list. Hyderabad consumer panel orders Kia India, dealer to pay rupees 1.1 lakh over recurring Carens DPF trouble. The buyer alleged that his diesel Kia Carens began throwing up serious technical faults within a month of purchase, forcing him to visit the service centre more than 25 times. GST annual return deadline today: Will government extend GSTR-9, GSTR-9C filing date? What businesses should know. GST annual return deadline for FY26 is 31 December 2026. No official extension has been verified. Here's who must file GSTR-9 and GSTR-9C, the late fees for missing the deadline and the three-year filing restriction. 8th Pay Commission 2027: From rupees 69,000 basic pay to pension hikes, 5 things employees await. The 8th Pay Commission could bring major changes in 2027. Check salary hike estimates, fitment factor, 18-month arrears and pension revision expectations. New Year 2027 road trips: 5 mistakes that could get your car insurance claim rejected, leaving you with repair bills. Planning a New Year 2027 road trip? Five common mistakes, from driving without a valid licence to delaying accident intimation, could jeopardise your car insurance claim and leave you paying repair bills. Bima Sugam car, bike insurance renewal: How to compare premiums from 10 general insurers online before you pay. Bima Sugam now allows car and two-wheeler owners to compare and renew motor insurance policies from 10 general insurers. Here's how the platform works. ITR filing deadline today: December 31 is the last day to file belated returns for AY26-27. What happens if you miss it?. December 31 is the last day to file belated ITR for AY 2026-27. Miss today's deadline and you may have to file an updated return, which attracts additional tax. Check late filing fees, penalties and options available after the deadline."
     },
     {
       "title": "Science and technology",
-      "text": "Next, science and technology. US urges faster shift to quantum-safe encryption after AI advances raise security concerns. The US government has called on businesses and government agencies to speed up the replacement of older encryption systems, warning that recent advances by artificial intelligence research laboratories could weaken some of the methods currently used to protect sensitive digital information. The EPA won't pull the plug on its online archive just yet. After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on Is Kalshi stacked against the little guy?. Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge. Do New Year's resolutions really work? Scientists have a surprising answer. Nearly six in ten people who responded to a yearlong study were still sticking to their New Year's resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering. Apple reportedly approves Samsung's next-gen OLED technology for iPhone 20 Pro: What's new in M17 display?. Samsung Display is reportedly replacing conventional green phosphorescent materials with a technology called phosphorescence-sensitised fluorescence (PSF). Trump signs ban on prediction market gambling involving war and death. On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the The worst hacks, breaches, and cyberattacks of 2026. From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026. Google cyberattack: Gemini 4 Hydrogen, Gemini 4 Carbon AI code stolen in hack; why are experts alarmed?. Google disclosed that a hacker accessed a cloud-testing environment and stole code linked to its Gemini AI models. The company says it found no evidence that model weights, customer information, or training data were accessed. Snapchat will add a 90-minute time limit for teens as part of child safety settlement. Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are Geothermal promises to start reshaping the grid in 2027. Geothermal power made big strides in the past year, setting it up for a big 2027. Scientists discover how discarded strawberry leaves could help fight Parkinson's. Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson's disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson's-like symptoms. iPhone 18 Pro, foldable iPhone Duo get massive price cuts at Vijay Sales Apple Days sale: Check bank offers and savings. Apart from the iPhone 18 Pro and iPhone Duo, Vijay Sales is offering discounts on several other Apple products during its Apple Days Sale. Google's Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare. While both have plenty to offer, there are differences that could make one a better fit than the other for you. A simple blood test catches 3 out of 4 Alzheimer's diagnostic errors. A simple blood test accurately detected a hallmark of Alzheimer's disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatments when they are most effective. Mint Explainer Will SIM binding make messaging apps safer?. Mandatory SIM binding will link messaging accounts in India to an active registered SIM, aiming to curb scams and improve offender traceability. What does it mean for users? SwitchBot's new AI Art Frame made me rethink color E Ink. Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the How to get the AI pop-ups in your Google Docs to go away. Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away. Nvidia funded an explosion of AI companies , now it might leave them hanging. Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield. Every year, TechCrunch's Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special. Bengaluru's Articulus Surgical unveils India-made Pulsar surgical robot: What makes it different? Inside its development. Articulus Surgical unveiled Pulsar, an indigenously developed surgical robot, at ASICON 2026 in Ahmedabad. The company says its modular, compact design can work with existing operating theatres and equipment, helping make robotic-assisted surgery more accessible and affordable for Indian hospitals. The year AI hacked it all. 2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week OPPO Reno17 Series India launch on January 7: 50MP telephoto camera, 4K HDR video and AI features revealed. OPPO Reno17 and Reno17c will launch in India on January 7, 2027, featuring 50MP telephoto cameras, advanced portrait photography and AI-powered editing tools. The Reno17 will also offer a 50MP quad-camera setup, 4K 60fps HDR video recording and upgraded Natural Tone 3.0 technology. Google pulls yet another Pixel AI feature that it hyped at launch. After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, Tiny magnetic whirlwinds reveal hidden flaws in quantum devices. Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods. Apple's iPhone 18e specs leaked with flagship upgrades: Camera Control, Dynamic Island tipped for first time. Apple iPhone 18e is tipped to feature a Camera Control button for the first time, alongside a redesigned chassis and Dynamic Island. The affordable iPhone could also get an A20 chipset and a larger 6.3-inch display ahead of its expected February or March 2027 launch."
+      "text": "Next, science and technology. What made California storms bad enough to postpone the Rose Parade. California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since The government squeezes in one more startup stake before 2027. The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10 percent of it, too. Rail Parcel App: How to book online as Indian Railways rolls out door-to-door service in 8 cities from Jan 15 Features. Indian Railways reportedly plans to launch its Rail parcel service in eight cities from January 15. Customers can book pickup, rail transport and delivery online, pay digitally and track shipments. 2026: a year in art on The Verge. 2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone AI is coming up with math that even experts find strange. AI may be coming up with ideas of its own now, including a strange new kind of math. Dutch banks face big increase in cyber incidents, central bank says. NETHERLANDS-CYBER-BANKS:Dutch banks face big increase in cyber incidents, central bank says 2026's biggest power play. At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more The AI graveyard: a running list of projects and startups that didn't make it. From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations. A tiny chip reveals a hidden weakness in a rare kidney cancer. Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that could point to new treatment opportunities. Cyberattack scare in Italy: Brunello Cucinelli investigates data theft, CSE suspends digital services over holiday. Italian luxury brand Brunello Cucinelli has received a ransom demand from hackers over allegedly stolen corporate data, which could expose customer and employee information. Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas. At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand Elizabeth Holmes heads into 2027 still fighting her conviction. Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one. Lenskart's Japanese Honeycomb Lens technology explained: How the rupees 5,000 anti-glare lenses work. Lenskart has launched OWNDAYS Japan's Honeycomb Lens Technology in India, featuring a specialised nanoscale coating designed to reduce glare and improve visual clarity during night driving and screen use. The next wave of fusion power startups promises to do it cheaper and faster. AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants. AI to reshape Indias tech, GCC landscape in 2027 as focus shifts from experimentation to business outcomes: Industry leaders. Artificial intelligence (AI) is expected to reshape India's technology industry and global capability centre (GCC) landscape in 2027, as businesses move beyond experimentation towards large-scale deployment, measurable outcomes and greater ownership of critical operations, industry leaders said in their year-end assessments. Nearly 190 new unicorns were minted in 2026 , here they are. In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year. Samsung Galaxy S27 series launch date leaked; S27 Pro, S27 Ultra and two more models expected. Samsung could unveil the Galaxy S27 series, including the Galaxy S27, S27+, S27 Pro and S27 Ultra, at its Galaxy Unpacked event on February 17, 2027. Xiaomi 18 Pro may be the first non-Pixel phone with Google AI summaries. Xiaomi 18 Pro may get Google's AI notification summaries, software suggests. The feature is unconfirmed and may miss the January 7 India launch. India favours platform-led child safety over blanket social media ban; proposes algorithm transparency, tighter safeguards. Asian financial firms sacrifice speed, efficiency as cyber threats mount. AI-SAFETY/ASIA-FINANCE (ANALYSIS, PIX):ANALYSIS-Asian financial firms sacrifice speed, efficiency as cyber threats mount AI competition in 2027 to hinge on cybersecurity, intellectual property and computing access: Debjani Ghosh. Competition in the global artificial intelligence (AI) industry is expected to increasingly revolve around cybersecurity, intellectual property rights and access to computing power in 2027, moving beyond the traditional focus on developing more advanced AI models, Debjani Ghosh, Distinguished Fellow at NITI Aayog, said. Bizarre crocodiles ruled Australia for 50 million years. What happened to them?. Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage. Scientists unlock nature's secret recipe for a rare cancer-fighting compound. Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain. A grad student's \"crazy\" idea led to a major breakthrough in aging research. Scientists have discovered rare DNA molecules capable of identifying elusive \"zombie cells\" linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans. Why Meta AI glasses are banned in the Netherlands Explained. The Dutch court's verdict comes with serious implications for the legal position of Meta's AI glasses, not just in the Netherlands, but across the European Union Amazon's \"indigenous breads,\" thought to be a fungus, were actually bread. Misidentified as fungus, humans apparently prepared them and stored them in the soil."
     },
     {
       "title": "Development and policy",
-      "text": "Now to development, infrastructure and government policy. Measuring India's green economy: 36 green value chains. Will 2027 be a year of tailwinds for India's economy?. India and UK convene 14th Economic and Financial Dialogue (EFD) at New Delhi today. India retail inflation at 6.17 percent in November, above RBI's 6 percent tolerance limit for second month. What next for India's 'cockroach' youth movement. Government preparing guidelines for rupees 2,814 cr scheme to promote critical mineral processing: Reddy. Inside India newsletter: Gold's worst drop since 2013 puts India's booming loan industry at risk. India plans policy roadmap to bring senior citizens back to work. Union Minister Pralhad Joshi says SAHAS scheme to strengthen India's green hydrogen ecosystem. India's 2026 Foreign Policy: Trade Breakthrough, West Asia War And Diplomatic Balancing. India's economy in 2027: Five forces that could drive the next phase of growth."
+      "text": "Now to development, infrastructure and government policy. Growth sacrifice from rate hikes low, India cenbank chief tells Times of India. RBI Chief Sees Limited Hit to India's Growth From Rate Hike. Ship Financing in India: Infrastructure Status and Bank Loans. Preview 2027: India's foreign policy navigates turbulence on multiple fronts India News. India's GDP grew in double digits in FY22 and FY23, shows new back series. Press Releases. Energy, technology, defence are the pillars of India–Guyana ties: High Commissioner Dharamkumar Seeraj. India economic growth outlook 2027: HSBC sees 7 percent growth, inflation easing to 4.5-5 percent. India's growth seen moderating to 7 percent in 2027, inflation may ease to 4.5-5 percent by December: HSBC MF. UP Cabinet clears Ganga Expressway extension to Haridwar, semiconductor policy. Digitalising India's Distribution Grid: Why Physical Infrastructure Readiness Comes First."
     },
     {
       "title": "Across India",
-      "text": "Turning to the big national stories. Retired SC judge SC Sharma to head delimitation commission, CEC Gyanesh Kumar to serve as ex-officio member. No proposal to link PDS ration with voter ID, food ministry tells Rajya Sabha. Bills on trademarks, designs and GI sent to standing committee. 17,785 cases of stone pelting on trains in 5 years. Adani rejects Congress claim of 1.5L acres of tribal land gift. After acrimonious debate in house, Congress skips Lok Sabha Speaker Om Birla's customary tea. PM Modi lauds party MPs for exposing opposition's 'lies' on tribal issues. Lawyer who abused CJI Surya Kant granted bail. Telangana relocates P V Narasimha Rao statue, BJP slams 'petty mindset'. Ayurveda gurukuls' debut sees 15 applicants per seat. Government explores biofertiliser coating to curb diversion of subsidised urea. The government is considering biofertiliser coating for subsidised urea to deter its diversion into industry. Farm-grade urea costs about six rupees per kilogram, while industrial-grade material costs nearly seventy rupees. Officials are using farmer-land verification, crop assessments and stock tracking to limit fertiliser supply-chain misuse. A system will regulate technical-grade supplies, while data analysis will flag suspicious sales for inspections. Jaishankar may go to Israel in January. Pavan Kapoor takes over as foreign secretary. Operation Sindoor, 'end of Naxalism' now part of NCERT Class X social science textbook. 7ft snow, failing health: Ladakh village pleads for evacuation. Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member. Held hostage in Libya since 2017, Patna teacher says working as university guard. Embassy in Tripoli says trying to facilitate Sanjeev Dhari Sinha's return home; he had been hired by university in 2009 Congress boycotts Speaker tea party, attends that hosted by Rajya Sabha Chairman. Day after Om Birla pulled up Rahul for making allegations without notice Adani Group rejects Rahul Gandhi's tribal land transfer allegations. Misrepresentation of facts, says Group in a statement."
+      "text": "Turning to the big national stories. 'Friendly people of India': Maldives' Muizzu condoles J and K avalanche deaths after warning 'neighbour' against 'interference'. Maldives President Mohamed Muizzu has conveyed his condolences to Prime Minister Narendra Modi following the loss of life in an avalanche in Jammu and Kashmir's Gurez Valley, expressing solidarity with the bereaved families and the people of India. From New Year resolutions to year-round reinvention. 'People's resistance' will defeat delimitation 'fraud': Rahul Gandhi. Calling delimitation panel fraud insult to statute: BJP. Delimit panel term will end just before 2029 poll announcement. 2026 warmest year on record since 1901: IMD. Bangladesh PM Tarique Rahman greets PM Modi and other Saarc leaders, sends new year's gift. Boy Found Alive In Avalanche-Hit J and K Village Days After Deadly Tragedy. The avalanche is believed to have struck the village late Sunday CSIR NET December 2026 Answer Key, Response Sheet Out; Objection Window Closes January 3. The CSIR UGC NET exam was conducted on December 19, 22 and 27, 2026. 2 Indian Sailors Missing After Oil Tanker Attacked In Strait Of Hormuz. A Liberia-flagged oil tanker carrying 13 Indians was attacked in the Strait of Hormuz Jammu and Kashmir Avalanche Updates: PM Modi Speaks To Omar Abdullah, Lt Governors Amid Crisis. Jammu and Kashmir Avalanche Updates Over 65 Dead, Many Missing As Massive Avalanche Buries Village In J and K's Gurez. It is not clear when exactly did the avalanche hit the village in J and K IIMC Announces PhD Admissions For 2026-27 Academic Session; 22 Seats Available, Apply By February 10. The Indian Institute of Mass Communication functions under the Ministry of Information and Broadcasting. Crackdown On Drug Mafia In J and K, Properties Worth rupees 4.47 Crore Seized. The properties attached and seized include five residential houses and as many as 82 buffaloes. Pakistan Says 45 Militants, 23 Soldiers Killed In Two Separate Clashes. A total of 23 Pakistani soldiers were killed during these operations, the military said. 7 Killed, Including Six-Year-Old In SUV-Dumper Collision In Arunachal. At least seven people died in a road mishap in Arunachal Pradesh. JNU Student Murder Case: Accused Roommate Sent To 14-Day Judicial Custody. He was arrested in the case of B.Tech student Ravi Teja. No OTP, 24 Transactions: rupees 8.13 Crore Stolen From Bandhan Bank Account In Cyberfraud. Graphic Era officials stated that the cyber fraud occurred between December 29 and 30. \"High-Danger\" Avalanche Warning Issued For 12 Districts In J and K. The warning was issued for six districts each in the Kashmir Valley and the Jammu region."
     },
     {
       "title": "Around the world",
-      "text": "And finally, here is what is happening around the world. Second 48-hour ceasefire between Ukraine and Russia takes effect. The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides. Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack. The two potential presidential contenders have to balance Trump's legacy-defining ambitions with a frustrated Republican base. Snapchat owner agrees to pay up to $500m in US child safety settlement. The firm said it would introduce features such as daily screen-time limits to teens in some US states. Bishop says more than 30 Christians beheaded in Mozambique. The latest attacks have drawn condemnation from countries around the world. South Korea set to end year with no foreign adoptions, for first time in 70 years. Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption. Resident investigated after eight killed in German building collapse. A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident. Co-pilot who survived Nigeria plane crash dies in hospital. All five crew members are now dead - investigators are trying to determine the cause of the crash. Corsican crime figure shot dead in French Riviera. Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes. New Dune film to be released in China despite cancellation of premiere. The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama. Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage. There have been several deadly crowd-related incidents in Nigeria during the festive season."
+      "text": "And finally, here is what is happening around the world. 'The toughest year for Cubans' - BBC reports from Havana. The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes. Trump says US working to get stranded Americans out of Cuba. The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this. Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes. Oil prices jump more than 6 percent on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday. Actor sues over Grand Theft Auto 6 character's resemblance to him. George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness. Tour bus crashes in Turkey, killing 23 and injuring 25. The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope. Al Jazeera cameraman killed in drone strike on hotel in Sudan. Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city. UK woman trafficked to Epstein ranch, New Mexico investigation alleges. The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein. Former Liberia vice-president ordered back to prison over drug charges. Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026 Nigerian singer surrenders to police after concert no-show sparks deadly rampage. There have been several deadly crowd-related incidents in Nigeria during the festive season. Cuba 'will not kneel before the empire', President Díaz-Canel says. The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana. Fireworks, drones and bell tolling at new year celebrations across the world. Asia, Middle East, Africa and large parts of Europe have welcomed 2027. 'This is no way to live': Cubans call for change after US strikes. Cubans in Havana tell the BBC about what change they wish to see in their country. Watch: On the ground in Cuba after US strikes. The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility. Car leaves path of destruction in Colorado craft store crash. Local police released footage showing the vehicle inside the damaged store. South Africans turn to drones to help tackle sky-high crime rate. South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it. Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help. Following the US airstrikes on Cuba, people on the island worry about what may lie in store. Bonding at Bite Club: The shark attack survivor group you hope to never join. Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience. Kim Jong Un urges Cuba to 'safeguard its sovereignty' following US strikes. North Korean leader backs Havana after US attack and praises advances in Pyongyang's missile defence capabilities."
     },
     {
       "title": "Sign-off",
